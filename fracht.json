@@ -1,5 +1,22 @@
 [
   {
+    "name": "Maersk Laguna",
+    "laenge": 299,
+    "liegeplatz": "Eurogate CTH",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-01",
+    "planAnkunft": "04:00",
+    "planAnkunftInfo": "01.12. 04:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-02",
+    "planAbfahrtZeit": "04:00",
+    "planAbfahrtInfo": "02.12. 04:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "Elbspring",
     "laenge": 168,
     "liegeplatz": "HHLA-CTT",
