@@ -34,6 +34,23 @@
     "istAbfahrtInfo": ""
   },
   {
+    "name": "Ever Ally",
+    "laenge": 399,
+    "liegeplatz": "Hafen Hamburg",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-11-30",
+    "planAnkunft": "23:00",
+    "planAnkunftInfo": "30.11. 23:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-01",
+    "planAbfahrtZeit": "23:00",
+    "planAbfahrtInfo": "01.12. 23:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "Clementine Maersk",
     "laenge": 346,
     "liegeplatz": "HHLA-CTA",
@@ -225,8 +242,8 @@
     "laenge": 294,
     "liegeplatz": "Eurogate CTH",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-11-29",
     "planAnkunft": "20:00",
     "planAnkunftInfo": "29.11. 20:00 Uhr",
@@ -234,8 +251,8 @@
     "abfahrtIso": "2026-11-30",
     "planAbfahrtZeit": "20:00",
     "planAbfahrtInfo": "30.11. 20:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "21:27",
+    "istAbfahrtInfo": "30.11. 21:27 Uhr (Signal)"
   },
   {
     "name": "Elbwind",
