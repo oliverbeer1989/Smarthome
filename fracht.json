@@ -17,6 +17,23 @@
     "istAbfahrtInfo": ""
   },
   {
+    "name": "Brenda",
+    "laenge": 229,
+    "liegeplatz": "Hafen Hamburg",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-11-30",
+    "planAnkunft": "10:00",
+    "planAnkunftInfo": "30.11. 10:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-01",
+    "planAbfahrtZeit": "10:00",
+    "planAbfahrtInfo": "01.12. 10:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "Marburg",
     "laenge": 158,
     "liegeplatz": "HHLA-CTA",
@@ -174,8 +191,8 @@
     "laenge": 293,
     "liegeplatz": "HHLA-CTA",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-11-29",
     "planAnkunft": "06:30",
     "planAnkunftInfo": "29.11. 06:30 Uhr",
@@ -183,8 +200,8 @@
     "abfahrtIso": "2026-11-30",
     "planAbfahrtZeit": "07:00",
     "planAbfahrtInfo": "30.11. 07:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "07:51",
+    "istAbfahrtInfo": "30.11. 07:51 Uhr (Signal)"
   },
   {
     "name": "MSC Preziosa",
