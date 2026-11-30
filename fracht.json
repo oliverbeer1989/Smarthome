@@ -21,8 +21,8 @@
     "laenge": 158,
     "liegeplatz": "HHLA-CTA",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-11-30",
     "planAnkunft": "01:30",
     "planAnkunftInfo": "30.11. 01:30 Uhr",
@@ -30,8 +30,8 @@
     "abfahrtIso": "2026-12-01",
     "planAbfahrtZeit": "01:00",
     "planAbfahrtInfo": "01.12. 01:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "03:55",
+    "istAbfahrtInfo": "30.11. 03:55 Uhr (Signal)"
   },
   {
     "name": "CMA CGM Figaro",
@@ -276,8 +276,8 @@
     "laenge": 399,
     "liegeplatz": "HHLA-CTT",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-11-28",
     "planAnkunft": "18:00",
     "planAnkunftInfo": "28.11. 18:00 Uhr",
