@@ -1,5 +1,22 @@
 [
   {
+    "name": "Navios Sky",
+    "laenge": 229,
+    "liegeplatz": "Hafen Hamburg",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-01",
+    "planAnkunft": "21:52",
+    "planAnkunftInfo": "01.12. 21:52 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-02",
+    "planAbfahrtZeit": "21:52",
+    "planAbfahrtInfo": "02.12. 21:52 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "MSC Alina",
     "laenge": 299,
     "liegeplatz": "HHLA-CTB",
@@ -140,8 +157,8 @@
     "laenge": 334,
     "liegeplatz": "Hafen Hamburg",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-11-30",
     "planAnkunft": "17:30",
     "planAnkunftInfo": "30.11. 17:30 Uhr",
@@ -149,16 +166,16 @@
     "abfahrtIso": "2026-12-01",
     "planAbfahrtZeit": "07:00",
     "planAbfahrtInfo": "01.12. 07:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "19:40",
+    "istAbfahrtInfo": "01.12. 19:40 Uhr (Signal)"
   },
   {
     "name": "Genoa Express",
     "laenge": 227,
     "liegeplatz": "HHLA-CTA",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-11-30",
     "planAnkunft": "17:00",
     "planAnkunftInfo": "30.11. 17:00 Uhr",
@@ -166,8 +183,8 @@
     "abfahrtIso": "2026-12-01",
     "planAbfahrtZeit": "17:00",
     "planAbfahrtInfo": "01.12. 17:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "19:40",
+    "istAbfahrtInfo": "01.12. 19:40 Uhr (Signal)"
   },
   {
     "name": "Jag Amaira",
