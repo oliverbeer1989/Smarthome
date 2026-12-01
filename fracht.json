@@ -1,5 +1,22 @@
 [
   {
+    "name": "MSC Alina",
+    "laenge": 299,
+    "liegeplatz": "HHLA-CTB",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-01",
+    "planAnkunft": "19:00",
+    "planAnkunftInfo": "01.12. 19:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-02",
+    "planAbfahrtZeit": "19:00",
+    "planAbfahrtInfo": "02.12. 19:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "Marburg",
     "laenge": 158,
     "liegeplatz": "Cruise Center Steinwerder",
