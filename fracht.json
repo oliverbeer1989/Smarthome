@@ -17,6 +17,23 @@
     "istAbfahrtInfo": ""
   },
   {
+    "name": "Atlantic Sea",
+    "laenge": 296,
+    "liegeplatz": "HHLA-Frucht",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-01",
+    "planAnkunft": "07:00",
+    "planAnkunftInfo": "01.12. 07:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-02",
+    "planAbfahrtZeit": "07:00",
+    "planAbfahrtInfo": "02.12. 07:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "Maersk Laguna",
     "laenge": 299,
     "liegeplatz": "Eurogate CTH",
