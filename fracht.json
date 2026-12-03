@@ -1,5 +1,22 @@
 [
   {
+    "name": "Containerships Borealis",
+    "laenge": 169,
+    "liegeplatz": "Eurogate CTH",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-03",
+    "planAnkunft": "23:00",
+    "planAnkunftInfo": "03.12. 23:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-04",
+    "planAbfahrtZeit": "23:00",
+    "planAbfahrtInfo": "04.12. 23:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "Elbsummer",
     "laenge": 168,
     "liegeplatz": "HHLA-CTT",
@@ -38,12 +55,12 @@
     "laenge": 272,
     "liegeplatz": "HHLA-CTA",
     "richtung": "ANKUNFT",
-    "imHafen": false,
+    "imHafen": true,
     "abgelegt": false,
     "ankunftIso": "2026-12-03",
     "planAnkunft": "14:03",
     "planAnkunftInfo": "03.12. 14:03 Uhr",
-    "istAnkunft": "",
+    "istAnkunft": "03.12. 17:08 Uhr (Signal)",
     "abfahrtIso": "2026-12-04",
     "planAbfahrtZeit": "14:03",
     "planAbfahrtInfo": "04.12. 14:03 Uhr (ca.)",
@@ -208,8 +225,8 @@
     "laenge": 299,
     "liegeplatz": "HHLA-CTA",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-02",
     "planAnkunft": "14:00",
     "planAnkunftInfo": "02.12. 14:00 Uhr",
@@ -217,8 +234,8 @@
     "abfahrtIso": "2026-12-03",
     "planAbfahrtZeit": "14:00",
     "planAbfahrtInfo": "03.12. 14:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "17:08",
+    "istAbfahrtInfo": "03.12. 17:08 Uhr (Signal)"
   },
   {
     "name": "DP World Limassol",
@@ -242,8 +259,8 @@
     "laenge": 168,
     "liegeplatz": "HHLA-CTA",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-02",
     "planAnkunft": "15:00",
     "planAnkunftInfo": "02.12. 15:00 Uhr",
@@ -251,8 +268,8 @@
     "abfahrtIso": "2026-12-03",
     "planAbfahrtZeit": "15:00",
     "planAbfahrtInfo": "03.12. 15:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "17:08",
+    "istAbfahrtInfo": "03.12. 17:08 Uhr (Signal)"
   },
   {
     "name": "Atlanta Express",
