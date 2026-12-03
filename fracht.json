@@ -1,5 +1,22 @@
 [
   {
+    "name": "Santorini Express",
+    "laenge": 272,
+    "liegeplatz": "HHLA-CTA",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-04",
+    "planAnkunft": "03:00",
+    "planAnkunftInfo": "04.12. 03:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-05",
+    "planAbfahrtZeit": "03:00",
+    "planAbfahrtInfo": "05.12. 03:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "Containerships Borealis",
     "laenge": 169,
     "liegeplatz": "Eurogate CTH",
@@ -208,8 +225,8 @@
     "laenge": 249,
     "liegeplatz": "Hafen Hamburg",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-02",
     "planAnkunft": "22:00",
     "planAnkunftInfo": "02.12. 22:00 Uhr",
@@ -217,8 +234,8 @@
     "abfahrtIso": "2026-12-03",
     "planAbfahrtZeit": "22:00",
     "planAbfahrtInfo": "03.12. 22:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "23:08",
+    "istAbfahrtInfo": "03.12. 23:08 Uhr (Signal)"
   },
   {
     "name": "CMA CGM Carl Antoine",
