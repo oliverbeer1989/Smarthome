@@ -34,6 +34,23 @@
     "istAbfahrtInfo": ""
   },
   {
+    "name": "Pacific Citrine",
+    "laenge": 183,
+    "liegeplatz": "Hafen Hamburg",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-05",
+    "planAnkunft": "00:00",
+    "planAnkunftInfo": "05.12. 00:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-06",
+    "planAbfahrtZeit": "00:00",
+    "planAbfahrtInfo": "06.12. 00:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "Amadea",
     "laenge": 193,
     "liegeplatz": "Cruise Center HafenCity",
