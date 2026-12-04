@@ -191,8 +191,8 @@
     "laenge": 216,
     "liegeplatz": "Cruise Center HafenCity",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-03",
     "planAnkunft": "08:00",
     "planAnkunftInfo": "03.12. 08:00 Uhr",
@@ -200,16 +200,16 @@
     "abfahrtIso": "2026-12-04",
     "planAbfahrtZeit": "08:00",
     "planAbfahrtInfo": "04.12. 08:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "10:00",
+    "istAbfahrtInfo": "04.12. 10:00 Uhr (Signal)"
   },
   {
     "name": "ONE Continuity",
     "laenge": 320,
     "liegeplatz": "HHLA-CTA",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-03",
     "planAnkunft": "08:30",
     "planAnkunftInfo": "03.12. 08:30 Uhr",
@@ -217,8 +217,8 @@
     "abfahrtIso": "2026-12-04",
     "planAbfahrtZeit": "01:30",
     "planAbfahrtInfo": "04.12. 01:30 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "10:00",
+    "istAbfahrtInfo": "04.12. 10:00 Uhr (Signal)"
   },
   {
     "name": "Elbmoon",
