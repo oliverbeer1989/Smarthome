@@ -1,5 +1,22 @@
 [
   {
+    "name": "Regina Oldendorff",
+    "laenge": 260,
+    "liegeplatz": "Hansaport",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-04",
+    "planAnkunft": "12:24",
+    "planAnkunftInfo": "04.12. 12:24 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-05",
+    "planAbfahrtZeit": "12:24",
+    "planAbfahrtInfo": "05.12. 12:24 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "Elbwater",
     "laenge": 151,
     "liegeplatz": "HHLA-CTA",
