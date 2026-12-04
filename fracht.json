@@ -21,8 +21,8 @@
     "laenge": 272,
     "liegeplatz": "HHLA-CTA",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-04",
     "planAnkunft": "01:00",
     "planAnkunftInfo": "04.12. 01:00 Uhr",
@@ -30,8 +30,8 @@
     "abfahrtIso": "2026-12-05",
     "planAbfahrtZeit": "03:00",
     "planAbfahrtInfo": "05.12. 03:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "19:11",
+    "istAbfahrtInfo": "04.12. 19:11 Uhr (Signal)"
   },
   {
     "name": "Containerships Borealis",
@@ -191,8 +191,8 @@
     "laenge": 157,
     "liegeplatz": "HHLA-CTA",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-03",
     "planAnkunft": "02:30",
     "planAnkunftInfo": "03.12. 02:30 Uhr",
@@ -200,8 +200,8 @@
     "abfahrtIso": "2026-12-03",
     "planAbfahrtZeit": "23:00",
     "planAbfahrtInfo": "03.12. 23:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "04:48",
+    "istAbfahrtInfo": "04.12. 04:48 Uhr (Signal)"
   },
   {
     "name": "Front Favour",
