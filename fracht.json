@@ -174,8 +174,8 @@
     "laenge": 223,
     "liegeplatz": "Eurogate CTH",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-05",
     "planAnkunft": "06:30",
     "planAnkunftInfo": "05.12. 06:30 Uhr",
@@ -183,8 +183,8 @@
     "abfahrtIso": "2026-12-06",
     "planAbfahrtZeit": "06:30",
     "planAbfahrtInfo": "06.12. 06:30 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "21:31",
+    "istAbfahrtInfo": "05.12. 21:31 Uhr (Signal)"
   },
   {
     "name": "Ever Echo",
@@ -361,8 +361,8 @@
     "laenge": 399,
     "liegeplatz": "HHLA-CTB",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-04",
     "planAnkunft": "11:00",
     "planAnkunftInfo": "04.12. 11:00 Uhr",
@@ -370,8 +370,8 @@
     "abfahrtIso": "2026-12-05",
     "planAbfahrtZeit": "11:00",
     "planAbfahrtInfo": "05.12. 11:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "22:29",
+    "istAbfahrtInfo": "05.12. 22:29 Uhr (Signal)"
   },
   {
     "name": "Santorini Express",
