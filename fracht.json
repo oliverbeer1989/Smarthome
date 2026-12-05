@@ -225,8 +225,8 @@
     "laenge": 229,
     "liegeplatz": "Hafen Hamburg",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-04",
     "planAnkunft": "12:30",
     "planAnkunftInfo": "04.12. 12:30 Uhr",
@@ -234,8 +234,8 @@
     "abfahrtIso": "2026-12-05",
     "planAbfahrtZeit": "12:30",
     "planAbfahrtInfo": "05.12. 12:30 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "13:53",
+    "istAbfahrtInfo": "05.12. 13:53 Uhr (Signal)"
   },
   {
     "name": "AAL Genoa",
@@ -259,8 +259,8 @@
     "laenge": 260,
     "liegeplatz": "Hansaport",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-04",
     "planAnkunft": "12:24",
     "planAnkunftInfo": "04.12. 12:24 Uhr",
@@ -268,8 +268,8 @@
     "abfahrtIso": "2026-12-05",
     "planAbfahrtZeit": "12:24",
     "planAbfahrtInfo": "05.12. 12:24 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "13:53",
+    "istAbfahrtInfo": "05.12. 13:53 Uhr (Signal)"
   },
   {
     "name": "HMM St Petersburg",
