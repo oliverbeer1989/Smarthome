@@ -38,8 +38,8 @@
     "laenge": 399,
     "liegeplatz": "Hafen Hamburg",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-05",
     "planAnkunft": "14:30",
     "planAnkunftInfo": "05.12. 14:30 Uhr",
@@ -47,8 +47,8 @@
     "abfahrtIso": "2026-12-06",
     "planAbfahrtZeit": "14:30",
     "planAbfahrtInfo": "06.12. 14:30 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "11:50",
+    "istAbfahrtInfo": "05.12. 11:50 Uhr (Signal)"
   },
   {
     "name": "Amera",
@@ -225,8 +225,8 @@
     "laenge": 169,
     "liegeplatz": "Eurogate CTH",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-04",
     "planAnkunft": "15:00",
     "planAnkunftInfo": "04.12. 15:00 Uhr",
@@ -234,16 +234,16 @@
     "abfahrtIso": "2026-12-04",
     "planAbfahrtZeit": "23:00",
     "planAbfahrtInfo": "04.12. 23:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "16:43",
+    "istAbfahrtInfo": "05.12. 16:43 Uhr (Signal)"
   },
   {
     "name": "CMA CGM Nador",
     "laenge": 151,
     "liegeplatz": "Eurogate CTH",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-04",
     "planAnkunft": "15:00",
     "planAnkunftInfo": "04.12. 15:00 Uhr",
@@ -251,8 +251,8 @@
     "abfahrtIso": "2026-12-05",
     "planAbfahrtZeit": "15:00",
     "planAbfahrtInfo": "05.12. 15:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "16:43",
+    "istAbfahrtInfo": "05.12. 16:43 Uhr (Signal)"
   },
   {
     "name": "Farmer",
