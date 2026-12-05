@@ -1,5 +1,39 @@
 [
   {
+    "name": "MSC Benin",
+    "laenge": 260,
+    "liegeplatz": "HHLA-CTB",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-05",
+    "planAnkunft": "18:00",
+    "planAnkunftInfo": "05.12. 18:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-06",
+    "planAbfahrtZeit": "18:00",
+    "planAbfahrtInfo": "06.12. 18:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
+    "name": "Bremerhaven Express",
+    "laenge": 300,
+    "liegeplatz": "HHLA-CTA",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-05",
+    "planAnkunft": "18:30",
+    "planAnkunftInfo": "05.12. 18:30 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-06",
+    "planAbfahrtZeit": "18:30",
+    "planAbfahrtInfo": "06.12. 18:30 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "OOCL Portugal",
     "laenge": 399,
     "liegeplatz": "Hafen Hamburg",
@@ -242,8 +276,8 @@
     "laenge": 159,
     "liegeplatz": "Hafen Hamburg",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-04",
     "planAnkunft": "13:00",
     "planAnkunftInfo": "04.12. 13:00 Uhr",
@@ -251,8 +285,8 @@
     "abfahrtIso": "2026-12-05",
     "planAbfahrtZeit": "13:00",
     "planAbfahrtInfo": "05.12. 13:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "15:01",
+    "istAbfahrtInfo": "05.12. 15:01 Uhr (Signal)"
   },
   {
     "name": "Regina Oldendorff",
