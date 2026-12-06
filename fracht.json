@@ -225,8 +225,8 @@
     "laenge": 337,
     "liegeplatz": "Cruise Center Steinwerder",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-05",
     "planAnkunft": "08:00",
     "planAnkunftInfo": "05.12. 08:00 Uhr",
@@ -234,8 +234,8 @@
     "abfahrtIso": "2026-12-06",
     "planAbfahrtZeit": "08:00",
     "planAbfahrtInfo": "06.12. 08:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "09:50",
+    "istAbfahrtInfo": "06.12. 09:50 Uhr (Signal)"
   },
   {
     "name": "Maersk Batam",
