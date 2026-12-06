@@ -72,12 +72,12 @@
     "laenge": 171,
     "liegeplatz": "Eurogate CTH",
     "richtung": "ANKUNFT",
-    "imHafen": false,
+    "imHafen": true,
     "abgelegt": false,
     "ankunftIso": "2026-12-06",
     "planAnkunft": "19:00",
     "planAnkunftInfo": "06.12. 19:00 Uhr",
-    "istAnkunft": "",
+    "istAnkunft": "06.12. 18:22 Uhr (Signal)",
     "abfahrtIso": "2026-12-07",
     "planAbfahrtZeit": "19:00",
     "planAbfahrtInfo": "07.12. 19:00 Uhr (ca.)",
@@ -191,8 +191,8 @@
     "laenge": 151,
     "liegeplatz": "HHLA-CTB",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-05",
     "planAnkunft": "19:00",
     "planAnkunftInfo": "05.12. 19:00 Uhr",
@@ -200,8 +200,8 @@
     "abfahrtIso": "2026-12-05",
     "planAbfahrtZeit": "07:00",
     "planAbfahrtInfo": "05.12. 07:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "20:19",
+    "istAbfahrtInfo": "06.12. 20:19 Uhr (Signal)"
   },
   {
     "name": "CMA CGM Nador",
@@ -225,8 +225,8 @@
     "laenge": 255,
     "liegeplatz": "Eurogate CTH",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-05",
     "planAnkunft": "19:00",
     "planAnkunftInfo": "05.12. 19:00 Uhr",
@@ -234,8 +234,8 @@
     "abfahrtIso": "2026-12-06",
     "planAbfahrtZeit": "19:00",
     "planAbfahrtInfo": "06.12. 19:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "20:19",
+    "istAbfahrtInfo": "06.12. 20:19 Uhr (Signal)"
   },
   {
     "name": "MSC Benin",
