@@ -1,5 +1,22 @@
 [
   {
+    "name": "Regina Oldendorff",
+    "laenge": 260,
+    "liegeplatz": "Hansaport",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-06",
+    "planAnkunft": "14:29",
+    "planAnkunftInfo": "06.12. 14:29 Uhr",
+    "istAnkunft": "04.12. 13:37 Uhr (Signal)",
+    "abfahrtIso": "2026-12-05",
+    "planAbfahrtZeit": "12:24",
+    "planAbfahrtInfo": "05.12. 12:24 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "MSC Preziosa",
     "laenge": 333,
     "liegeplatz": "Cruise Center Steinwerder",
@@ -106,8 +123,8 @@
     "laenge": 151,
     "liegeplatz": "Eurogate CTH",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-05",
     "planAnkunft": "19:00",
     "planAnkunftInfo": "05.12. 19:00 Uhr",
@@ -115,8 +132,8 @@
     "abfahrtIso": "2026-12-05",
     "planAbfahrtZeit": "15:00",
     "planAbfahrtInfo": "05.12. 15:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "06:40",
+    "istAbfahrtInfo": "06.12. 06:40 Uhr (Signal)"
   },
   {
     "name": "CMA CGM Tiga",
@@ -259,8 +276,8 @@
     "laenge": 183,
     "liegeplatz": "Hafen Hamburg",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-05",
     "planAnkunft": "01:00",
     "planAnkunftInfo": "05.12. 01:00 Uhr",
@@ -372,23 +389,6 @@
     "planAbfahrtInfo": "05.12. 13:00 Uhr (ca.)",
     "istAbfahrt": "15:01",
     "istAbfahrtInfo": "05.12. 15:01 Uhr (Signal)"
-  },
-  {
-    "name": "Regina Oldendorff",
-    "laenge": 260,
-    "liegeplatz": "Hansaport",
-    "richtung": "ANKUNFT",
-    "imHafen": false,
-    "abgelegt": true,
-    "ankunftIso": "2026-12-04",
-    "planAnkunft": "12:24",
-    "planAnkunftInfo": "04.12. 12:24 Uhr",
-    "istAnkunft": "04.12. 13:37 Uhr (Signal)",
-    "abfahrtIso": "2026-12-05",
-    "planAbfahrtZeit": "12:24",
-    "planAbfahrtInfo": "05.12. 12:24 Uhr (ca.)",
-    "istAbfahrt": "13:53",
-    "istAbfahrtInfo": "05.12. 13:53 Uhr (Signal)"
   },
   {
     "name": "HMM St Petersburg",
