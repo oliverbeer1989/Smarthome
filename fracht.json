@@ -1,22 +1,5 @@
 [
   {
-    "name": "Sandnes",
-    "laenge": 166,
-    "liegeplatz": "Hafen Hamburg",
-    "richtung": "ANKUNFT",
-    "imHafen": false,
-    "abgelegt": false,
-    "ankunftIso": "2026-12-06",
-    "planAnkunft": "02:00",
-    "planAnkunftInfo": "06.12. 02:00 Uhr",
-    "istAnkunft": "",
-    "abfahrtIso": "2026-12-07",
-    "planAbfahrtZeit": "02:00",
-    "planAbfahrtInfo": "07.12. 02:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
-  },
-  {
     "name": "Al Riffa",
     "laenge": 366,
     "liegeplatz": "Eurogate CTH",
@@ -47,6 +30,23 @@
     "abfahrtIso": "2026-12-04",
     "planAbfahrtZeit": "14:03",
     "planAbfahrtInfo": "04.12. 14:03 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
+    "name": "Sandnes",
+    "laenge": 166,
+    "liegeplatz": "Hafen Hamburg",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-06",
+    "planAnkunft": "02:00",
+    "planAnkunftInfo": "06.12. 02:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-07",
+    "planAbfahrtZeit": "02:00",
+    "planAbfahrtInfo": "07.12. 02:00 Uhr (ca.)",
     "istAbfahrt": "",
     "istAbfahrtInfo": ""
   },
@@ -242,8 +242,8 @@
     "laenge": 183,
     "liegeplatz": "Hafen Hamburg",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-05",
     "planAnkunft": "01:00",
     "planAnkunftInfo": "05.12. 01:00 Uhr",
@@ -251,16 +251,16 @@
     "abfahrtIso": "2026-12-06",
     "planAbfahrtZeit": "01:00",
     "planAbfahrtInfo": "06.12. 01:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "02:04",
+    "istAbfahrtInfo": "06.12. 02:04 Uhr (Signal)"
   },
   {
     "name": "Pacific Citrine",
     "laenge": 183,
     "liegeplatz": "Hafen Hamburg",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-05",
     "planAnkunft": "00:00",
     "planAnkunftInfo": "05.12. 00:00 Uhr",
@@ -268,8 +268,8 @@
     "abfahrtIso": "2026-12-06",
     "planAbfahrtZeit": "00:00",
     "planAbfahrtInfo": "06.12. 00:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "02:04",
+    "istAbfahrtInfo": "06.12. 02:04 Uhr (Signal)"
   },
   {
     "name": "Neta A",
