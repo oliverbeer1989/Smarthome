@@ -1,5 +1,22 @@
 [
   {
+    "name": "Bow Erikson",
+    "laenge": 183,
+    "liegeplatz": "Hafen Hamburg",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-07",
+    "planAnkunft": "15:00",
+    "planAnkunftInfo": "07.12. 15:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-08",
+    "planAbfahrtZeit": "15:00",
+    "planAbfahrtInfo": "08.12. 15:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "ZIM Vietnam",
     "laenge": 304,
     "liegeplatz": "HHLA-CTB",
@@ -72,8 +89,8 @@
     "laenge": 300,
     "liegeplatz": "HHLA-CTA",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-06",
     "planAnkunft": "18:30",
     "planAnkunftInfo": "06.12. 18:30 Uhr",
@@ -81,16 +98,16 @@
     "abfahrtIso": "2026-12-06",
     "planAbfahrtZeit": "18:30",
     "planAbfahrtInfo": "06.12. 18:30 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "10:51",
+    "istAbfahrtInfo": "07.12. 10:51 Uhr (Signal)"
   },
   {
     "name": "Seatrade Chile",
     "laenge": 171,
     "liegeplatz": "Eurogate CTH",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-06",
     "planAnkunft": "19:00",
     "planAnkunftInfo": "06.12. 19:00 Uhr",
@@ -191,8 +208,8 @@
     "laenge": 166,
     "liegeplatz": "Hafen Hamburg",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-06",
     "planAnkunft": "02:00",
     "planAnkunftInfo": "06.12. 02:00 Uhr",
@@ -200,8 +217,8 @@
     "abfahrtIso": "2026-12-07",
     "planAbfahrtZeit": "02:00",
     "planAbfahrtInfo": "07.12. 02:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "12:07",
+    "istAbfahrtInfo": "07.12. 12:07 Uhr (Signal)"
   },
   {
     "name": "CMA CGM Tiga",
