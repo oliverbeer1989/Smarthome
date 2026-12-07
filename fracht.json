@@ -2,7 +2,7 @@
   {
     "name": "HMM Drive",
     "laenge": 365,
-    "liegeplatz": "Hafen Hamburg",
+    "liegeplatz": "HHLA-CTA",
     "richtung": "ANKUNFT",
     "imHafen": true,
     "abgelegt": false,
@@ -34,6 +34,23 @@
     "istAbfahrtInfo": ""
   },
   {
+    "name": "Ava D",
+    "laenge": 167,
+    "liegeplatz": "HHLA-CTT",
+    "richtung": "ANKUNFT",
+    "imHafen": true,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-07",
+    "planAnkunft": "23:00",
+    "planAnkunftInfo": "07.12. 23:00 Uhr",
+    "istAnkunft": "07.12. 17:07 Uhr (Signal)",
+    "abfahrtIso": "2026-12-08",
+    "planAbfahrtZeit": "15:00",
+    "planAbfahrtInfo": "08.12. 15:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "Bow Erikson",
     "laenge": 183,
     "liegeplatz": "Hafen Hamburg",
@@ -51,29 +68,12 @@
     "istAbfahrtInfo": ""
   },
   {
-    "name": "Ava D",
-    "laenge": 167,
-    "liegeplatz": "HHLA-CTT",
-    "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
-    "ankunftIso": "2026-12-07",
-    "planAnkunft": "15:00",
-    "planAnkunftInfo": "07.12. 15:00 Uhr",
-    "istAnkunft": "07.12. 17:07 Uhr (Signal)",
-    "abfahrtIso": "2026-12-08",
-    "planAbfahrtZeit": "15:00",
-    "planAbfahrtInfo": "08.12. 15:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
-  },
-  {
     "name": "Elbwind",
     "laenge": 151,
     "liegeplatz": "Eurogate CTH",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-07",
     "planAnkunft": "15:00",
     "planAnkunftInfo": "07.12. 15:00 Uhr",
@@ -81,8 +81,8 @@
     "abfahrtIso": "2026-12-08",
     "planAbfahrtZeit": "15:00",
     "planAbfahrtInfo": "08.12. 15:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "14:53",
+    "istAbfahrtInfo": "07.12. 14:53 Uhr (Signal)"
   },
   {
     "name": "Grande Luanda",
