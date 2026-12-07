@@ -1,22 +1,5 @@
 [
   {
-    "name": "Madrid Maersk",
-    "laenge": 399,
-    "liegeplatz": "Eurogate CTH",
-    "richtung": "ANKUNFT",
-    "imHafen": false,
-    "abgelegt": false,
-    "ankunftIso": "2026-12-07",
-    "planAnkunft": "04:30",
-    "planAnkunftInfo": "07.12. 04:30 Uhr",
-    "istAnkunft": "",
-    "abfahrtIso": "2026-12-08",
-    "planAbfahrtZeit": "04:30",
-    "planAbfahrtInfo": "08.12. 04:30 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
-  },
-  {
     "name": "Atlantic Sun",
     "laenge": 296,
     "liegeplatz": "HHLA-Frucht",
@@ -30,6 +13,23 @@
     "abfahrtIso": "2026-12-08",
     "planAbfahrtZeit": "07:00",
     "planAbfahrtInfo": "08.12. 07:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
+    "name": "Madrid Maersk",
+    "laenge": 399,
+    "liegeplatz": "Eurogate CTH",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-07",
+    "planAnkunft": "04:30",
+    "planAnkunftInfo": "07.12. 04:30 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-08",
+    "planAbfahrtZeit": "04:30",
+    "planAbfahrtInfo": "08.12. 04:30 Uhr (ca.)",
     "istAbfahrt": "",
     "istAbfahrtInfo": ""
   },
