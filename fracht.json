@@ -1,5 +1,39 @@
 [
   {
+    "name": "HMM Drive",
+    "laenge": 365,
+    "liegeplatz": "Hafen Hamburg",
+    "richtung": "ANKUNFT",
+    "imHafen": true,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-07",
+    "planAnkunft": "18:30",
+    "planAnkunftInfo": "07.12. 18:30 Uhr",
+    "istAnkunft": "07.12. 07:40 Uhr (Signal)",
+    "abfahrtIso": "2026-12-08",
+    "planAbfahrtZeit": "06:00",
+    "planAbfahrtInfo": "08.12. 06:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
+    "name": "Xin Chang Sha",
+    "laenge": 263,
+    "liegeplatz": "HHLA-CTT",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-07",
+    "planAnkunft": "20:00",
+    "planAnkunftInfo": "07.12. 20:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-08",
+    "planAbfahrtZeit": "20:00",
+    "planAbfahrtInfo": "08.12. 20:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "Bow Erikson",
     "laenge": 183,
     "liegeplatz": "Hafen Hamburg",
@@ -119,23 +153,6 @@
     "istAbfahrtInfo": "07.12. 02:32 Uhr (Signal)"
   },
   {
-    "name": "HMM Drive",
-    "laenge": 365,
-    "liegeplatz": "Hafen Hamburg",
-    "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
-    "ankunftIso": "2026-12-07",
-    "planAnkunft": "06:00",
-    "planAnkunftInfo": "07.12. 06:00 Uhr",
-    "istAnkunft": "07.12. 07:40 Uhr (Signal)",
-    "abfahrtIso": "2026-12-08",
-    "planAbfahrtZeit": "06:00",
-    "planAbfahrtInfo": "08.12. 06:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
-  },
-  {
     "name": "Bremerhaven Express",
     "laenge": 300,
     "liegeplatz": "HHLA-CTA",
@@ -191,8 +208,8 @@
     "laenge": 260,
     "liegeplatz": "Hansaport",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-06",
     "planAnkunft": "14:29",
     "planAnkunftInfo": "06.12. 14:29 Uhr",
@@ -200,8 +217,8 @@
     "abfahrtIso": "2026-12-05",
     "planAbfahrtZeit": "12:24",
     "planAbfahrtInfo": "05.12. 12:24 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "15:58",
+    "istAbfahrtInfo": "07.12. 15:58 Uhr (Signal)"
   },
   {
     "name": "MSC Preziosa",
