@@ -17,23 +17,6 @@
     "istAbfahrtInfo": ""
   },
   {
-    "name": "HMM Drive",
-    "laenge": 365,
-    "liegeplatz": "Hafen Hamburg",
-    "richtung": "ANKUNFT",
-    "imHafen": false,
-    "abgelegt": false,
-    "ankunftIso": "2026-12-07",
-    "planAnkunft": "06:00",
-    "planAnkunftInfo": "07.12. 06:00 Uhr",
-    "istAnkunft": "",
-    "abfahrtIso": "2026-12-08",
-    "planAbfahrtZeit": "06:00",
-    "planAbfahrtInfo": "08.12. 06:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
-  },
-  {
     "name": "Atlantic Sun",
     "laenge": 296,
     "liegeplatz": "HHLA-Frucht",
@@ -47,6 +30,23 @@
     "abfahrtIso": "2026-12-08",
     "planAbfahrtZeit": "07:00",
     "planAbfahrtInfo": "08.12. 07:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
+    "name": "HMM Drive",
+    "laenge": 365,
+    "liegeplatz": "Hafen Hamburg",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-07",
+    "planAnkunft": "06:00",
+    "planAnkunftInfo": "07.12. 06:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-08",
+    "planAbfahrtZeit": "06:00",
+    "planAbfahrtInfo": "08.12. 06:00 Uhr (ca.)",
     "istAbfahrt": "",
     "istAbfahrtInfo": ""
   },
