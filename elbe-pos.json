@@ -57,12 +57,12 @@
     "laenge": null,
     "shipType": null,
     "ort": "Vor Brunsbüttel (NOK)",
-    "lat": 53.8782,
-    "lng": 9.1079,
-    "sog": 7.5,
-    "cog": 78,
-    "uhrzeit": "00:55",
-    "ts": 1796687772719
+    "lat": 53.8873,
+    "lng": 9.1773,
+    "sog": 0,
+    "cog": 102,
+    "uhrzeit": "02:02",
+    "ts": 1796691841001
   },
   "JOHANNREINKE": {
     "name": "JOHANN REINKE",
@@ -126,8 +126,8 @@
     "lng": 9.8894,
     "sog": 0,
     "cog": 360,
-    "uhrzeit": "00:55",
-    "ts": 1796687838466
+    "uhrzeit": "02:02",
+    "ts": 1796691837108
   },
   "NEWYORK": {
     "name": "NEW YORK",
@@ -191,8 +191,8 @@
     "lng": 9.9794,
     "sog": 0,
     "cog": 360,
-    "uhrzeit": "00:55",
-    "ts": 1796687780733
+    "uhrzeit": "02:02",
+    "ts": 1796691842611
   },
   "MEDEM": {
     "name": "MEDEM",
@@ -308,8 +308,8 @@
     "lng": 9.9409,
     "sog": 0,
     "cog": 360,
-    "uhrzeit": "00:55",
-    "ts": 1796687786144
+    "uhrzeit": "02:02",
+    "ts": 1796691816790
   },
   "SALMO": {
     "name": "SALMO",
@@ -420,13 +420,13 @@
     "mmsi": "636020917",
     "laenge": null,
     "shipType": null,
-    "ort": "Vor Lühesand / Hetlingen",
-    "lat": 53.5868,
-    "lng": 9.612,
-    "sog": 11.2,
-    "cog": 137,
-    "uhrzeit": "00:55",
-    "ts": 1796687792504
+    "ort": "Vor Teufelsbrück / Finkenwerder",
+    "lat": 53.5416,
+    "lng": 9.8996,
+    "sog": 9.2,
+    "cog": 91,
+    "uhrzeit": "02:02",
+    "ts": 1796691815274
   },
   "WILSONSAGA": {
     "name": "WILSON SAGA",
@@ -461,11 +461,11 @@
     "shipType": 33,
     "ort": "Im Hafen.",
     "lat": 53.5245,
-    "lng": 9.9406,
+    "lng": 9.9407,
     "sog": 0,
     "cog": 360,
-    "uhrzeit": "00:55",
-    "ts": 1796687826614
+    "uhrzeit": "02:02",
+    "ts": 1796691822748
   },
   "ALTENWERDER": {
     "name": "ALTENWERDER",
@@ -477,8 +477,8 @@
     "lng": 9.8708,
     "sog": 0,
     "cog": 339,
-    "uhrzeit": "00:55",
-    "ts": 1796687793941
+    "uhrzeit": "02:02",
+    "ts": 1796691844764
   },
   "REEPERBAHN": {
     "name": "REEPERBAHN",
@@ -487,11 +487,11 @@
     "shipType": 60,
     "ort": "Vor Teufelsbrück / Finkenwerder",
     "lat": 53.5363,
-    "lng": 9.8711,
+    "lng": 9.871,
     "sog": 0,
-    "cog": 54,
-    "uhrzeit": "00:55",
-    "ts": 1796687834675
+    "cog": 216,
+    "uhrzeit": "02:02",
+    "ts": 1796691853895
   },
   "HEINRICH": {
     "name": "HEINRICH",
@@ -600,15 +600,15 @@
   "RONJA": {
     "name": "RONJA",
     "mmsi": "211471070",
-    "laenge": 84,
+    "laenge": 127,
     "shipType": 70,
     "ort": "Im Hafen.",
     "lat": 53.526,
     "lng": 10.0021,
     "sog": 0,
     "cog": 360,
-    "uhrzeit": "00:55",
-    "ts": 1796687801273
+    "uhrzeit": "02:02",
+    "ts": 1796691825493
   },
   "ALTONA": {
     "name": "ALTONA",
@@ -685,8 +685,8 @@
     "lng": 9.9314,
     "sog": 0,
     "cog": 360,
-    "uhrzeit": "00:55",
-    "ts": 1796687807314
+    "uhrzeit": "02:02",
+    "ts": 1796691843140
   },
   "TIGER": {
     "name": "TIGER",
@@ -698,8 +698,8 @@
     "lng": 9.9684,
     "sog": 0,
     "cog": 360,
-    "uhrzeit": "00:55",
-    "ts": 1796687828831
+    "uhrzeit": "02:02",
+    "ts": 1796691858651
   },
   "PILOTDITHMARSCHEN": {
     "name": "PILOT DITHMARSCHEN",
@@ -709,10 +709,10 @@
     "ort": "Vor Brunsbüttel (NOK)",
     "lat": 53.9011,
     "lng": 9.1556,
-    "sog": 0.1,
-    "cog": 21,
-    "uhrzeit": "00:55",
-    "ts": 1796687807570
+    "sog": 0,
+    "cog": 350,
+    "uhrzeit": "02:02",
+    "ts": 1796691807762
   },
   "NEULAND": {
     "name": "NEULAND",
@@ -763,8 +763,8 @@
     "lng": 9.1575,
     "sog": 0,
     "cog": 360,
-    "uhrzeit": "00:55",
-    "ts": 1796687810350
+    "uhrzeit": "02:02",
+    "ts": 1796691822178
   },
   "HENRYKOEPCKE": {
     "name": "HENRY KOEPCKE",
@@ -789,8 +789,8 @@
     "lng": 9.8812,
     "sog": 0,
     "cog": 245,
-    "uhrzeit": "00:55",
-    "ts": 1796687810413
+    "uhrzeit": "02:02",
+    "ts": 1796691830376
   },
   "MERSEY": {
     "name": "MERSEY",
@@ -893,8 +893,8 @@
     "lng": 8.4881,
     "sog": 0,
     "cog": 311,
-    "uhrzeit": "00:55",
-    "ts": 1796687814140
+    "uhrzeit": "02:02",
+    "ts": 1796691850202
   },
   "VBPERFECT": {
     "name": "VB PERFECT",
@@ -906,8 +906,8 @@
     "lng": 9.9619,
     "sog": 0,
     "cog": 223,
-    "uhrzeit": "00:55",
-    "ts": 1796687814894
+    "uhrzeit": "02:02",
+    "ts": 1796691845019
   },
   "TRAUTEABICHT": {
     "name": "TRAUTE ABICHT",
@@ -919,8 +919,8 @@
     "lng": 10.0354,
     "sog": 0,
     "cog": 360,
-    "uhrzeit": "00:55",
-    "ts": 1796687815338
+    "uhrzeit": "02:02",
+    "ts": 1796691838358
   },
   "EQUULEUSLEADER": {
     "name": "EQUULEUS LEADER",
@@ -944,9 +944,9 @@
     "lat": 53.8907,
     "lng": 9.1448,
     "sog": 0,
-    "cog": 66,
-    "uhrzeit": "00:55",
-    "ts": 1796687815733
+    "cog": 184,
+    "uhrzeit": "02:02",
+    "ts": 1796691856019
   },
   "WILHELMKROOSS": {
     "name": "WILHELM KROOSS",
@@ -994,11 +994,11 @@
     "shipType": 80,
     "ort": "Im Hafen.",
     "lat": 53.5317,
-    "lng": 9.9675,
+    "lng": 9.9674,
     "sog": 0,
     "cog": 0,
-    "uhrzeit": "00:55",
-    "ts": 1796687820896
+    "uhrzeit": "02:02",
+    "ts": 1796691849195
   },
   "ELBCLEARING3": {
     "name": "ELBCLEARING 3",
@@ -1010,8 +1010,8 @@
     "lng": 9.5112,
     "sog": 0,
     "cog": 168,
-    "uhrzeit": "00:55",
-    "ts": 1796687821229
+    "uhrzeit": "02:02",
+    "ts": 1796691800934
   },
   "WASSERBOOT1": {
     "name": "WASSERBOOT 1",
@@ -1153,8 +1153,8 @@
     "lng": 9.9559,
     "sog": 0,
     "cog": 340,
-    "uhrzeit": "00:55",
-    "ts": 1796687827058
+    "uhrzeit": "02:02",
+    "ts": 1796691790472
   },
   "STOERORT": {
     "name": "STOERORT",
@@ -1218,8 +1218,8 @@
     "lng": 9.9558,
     "sog": 0,
     "cog": 319,
-    "uhrzeit": "00:55",
-    "ts": 1796687828831
+    "uhrzeit": "02:02",
+    "ts": 1796691828740
   },
   "TONNE": {
     "name": "TONNE",
@@ -1282,9 +1282,9 @@
     "lat": 53.4737,
     "lng": 9.9877,
     "sog": 0,
-    "cog": 22,
-    "uhrzeit": "00:55",
-    "ts": 1796687831279
+    "cog": 7,
+    "uhrzeit": "02:02",
+    "ts": 1796691791229
   },
   "FARMER": {
     "name": "FARMER",
@@ -1322,8 +1322,8 @@
     "lng": 9.9721,
     "sog": 0,
     "cog": 227,
-    "uhrzeit": "00:55",
-    "ts": 1796687831966
+    "uhrzeit": "02:02",
+    "ts": 1796691791229
   },
   "MARPOLTAXI": {
     "name": "MARPOL-TAXI",
@@ -1387,8 +1387,8 @@
     "lng": 9.9803,
     "sog": 0,
     "cog": 360,
-    "uhrzeit": "00:55",
-    "ts": 1796687834425
+    "uhrzeit": "02:02",
+    "ts": 1796691796018
   },
   "HENDRIKS": {
     "name": "HENDRIK-S",
@@ -1422,12 +1422,12 @@
     "laenge": null,
     "shipType": 50,
     "ort": "Vor Brunsbüttel (NOK)",
-    "lat": 53.8898,
-    "lng": 9.1453,
-    "sog": 0.1,
-    "cog": 339,
-    "uhrzeit": "00:55",
-    "ts": 1796687836088
+    "lat": 53.8784,
+    "lng": 9.1235,
+    "sog": 11.8,
+    "cog": 264,
+    "uhrzeit": "02:02",
+    "ts": 1796691802630
   },
   "KLEINFRITZCHEN": {
     "name": "KLEIN FRITZCHEN",
@@ -1449,11 +1449,11 @@
     "shipType": 69,
     "ort": "Vor Brunsbüttel (NOK)",
     "lat": 53.9303,
-    "lng": 9.2095,
+    "lng": 9.2094,
     "sog": 0,
     "cog": 88,
-    "uhrzeit": "00:55",
-    "ts": 1796687838466
+    "uhrzeit": "02:02",
+    "ts": 1796691838523
   },
   "LAPALOMA": {
     "name": "LA PALOMA",
@@ -1465,8 +1465,8 @@
     "lng": 9.8692,
     "sog": 0,
     "cog": 360,
-    "uhrzeit": "00:55",
-    "ts": 1796687839282
+    "uhrzeit": "02:02",
+    "ts": 1796691858426
   },
   "BLANKENESE": {
     "name": "BLANKENESE",
@@ -1477,9 +1477,9 @@
     "lat": 53.5447,
     "lng": 9.9567,
     "sog": 0,
-    "cog": 197,
-    "uhrzeit": "00:55",
-    "ts": 1796687840097
+    "cog": 171,
+    "uhrzeit": "02:02",
+    "ts": 1796691801131
   },
   "KOLLMAR": {
     "name": "KOLLMAR",
@@ -1530,8 +1530,8 @@
     "lng": 9.1495,
     "sog": 0,
     "cog": 280,
-    "uhrzeit": "00:55",
-    "ts": 1796687843961
+    "uhrzeit": "02:02",
+    "ts": 1796691824232
   },
   "BRESLAU": {
     "name": "BRESLAU",
@@ -1579,11 +1579,11 @@
     "shipType": 99,
     "ort": "Bei Cuxhaven",
     "lat": 53.5371,
-    "lng": 8.5742,
+    "lng": 8.5743,
     "sog": 0,
     "cog": 360,
-    "uhrzeit": "00:55",
-    "ts": 1796687846103
+    "uhrzeit": "02:02",
+    "ts": 1796691854766
   },
   "SOPHIASORAYA": {
     "name": "SOPHIA SORAYA",
@@ -1633,9 +1633,802 @@
     "lat": 53.545,
     "lng": 9.9574,
     "sog": 0,
-    "cog": 171,
-    "uhrzeit": "00:55",
-    "ts": 1796687847686
+    "cog": 161,
+    "uhrzeit": "02:02",
+    "ts": 1796691845019
+  },
+  "ANITA": {
+    "name": "ANITA",
+    "mmsi": "211183070",
+    "laenge": null,
+    "shipType": 69,
+    "ort": "Im Hafen.",
+    "lat": 53.5455,
+    "lng": 9.9683,
+    "sog": 0,
+    "cog": 2,
+    "uhrzeit": "02:02",
+    "ts": 1796691790675
+  },
+  "SOMMERSPROSSE": {
+    "name": "SOMMERSPROSSE",
+    "mmsi": "211838320",
+    "laenge": null,
+    "shipType": null,
+    "ort": "Im Hafen.",
+    "lat": 53.5433,
+    "lng": 9.981,
+    "sog": 0.1,
+    "cog": 360,
+    "uhrzeit": "02:02",
+    "ts": 1796691791019
+  },
+  "SOPHIE": {
+    "name": "SOPHIE",
+    "mmsi": "211526910",
+    "laenge": null,
+    "shipType": null,
+    "ort": "Bei Cuxhaven",
+    "lat": 53.5248,
+    "lng": 8.5759,
+    "sog": 0,
+    "cog": 360,
+    "uhrzeit": "02:02",
+    "ts": 1796691791346
+  },
+  "ATLANTIS": {
+    "name": "ATLANTIS",
+    "mmsi": "205231000",
+    "laenge": 80,
+    "shipType": 33,
+    "ort": "Auf See / Nordsee",
+    "lat": 53.5689,
+    "lng": 8.5437,
+    "sog": 0,
+    "cog": 203,
+    "uhrzeit": "02:02",
+    "ts": 1796691824232
+  },
+  "PAULINEABICHT": {
+    "name": "PAULINE ABICHT",
+    "mmsi": "211512280",
+    "laenge": null,
+    "shipType": 69,
+    "ort": "Im Hafen.",
+    "lat": 53.5282,
+    "lng": 10.0541,
+    "sog": 0,
+    "cog": 0,
+    "uhrzeit": "02:02",
+    "ts": 1796691795318
+  },
+  "DETTMERTANK52": {
+    "name": "DETTMER TANK 52",
+    "mmsi": "211178250",
+    "laenge": 86,
+    "shipType": 80,
+    "ort": "Im Hafen.",
+    "lat": 53.5296,
+    "lng": 10.0525,
+    "sog": 0,
+    "cog": 360,
+    "uhrzeit": "02:02",
+    "ts": 1796691795319
+  },
+  "MAREFRISIUM": {
+    "name": "MARE FRISIUM",
+    "mmsi": "244596000",
+    "laenge": 50,
+    "shipType": 36,
+    "ort": "Im Hafen.",
+    "lat": 53.5422,
+    "lng": 9.9878,
+    "sog": 0,
+    "cog": 360,
+    "uhrzeit": "02:02",
+    "ts": 1796691797380
+  },
+  "RAINERABICHT": {
+    "name": "RAINER ABICHT",
+    "mmsi": "211184660",
+    "laenge": null,
+    "shipType": 99,
+    "ort": "Im Hafen.",
+    "lat": 53.545,
+    "lng": 9.9715,
+    "sog": 0,
+    "cog": 360,
+    "uhrzeit": "02:02",
+    "ts": 1796691800934
+  },
+  "WILLI": {
+    "name": "WILLI",
+    "mmsi": "211741170",
+    "laenge": null,
+    "shipType": 37,
+    "ort": "Im Hafen.",
+    "lat": 53.5286,
+    "lng": 10.0507,
+    "sog": 0,
+    "cog": 360,
+    "uhrzeit": "02:02",
+    "ts": 1796691801844
+  },
+  "VBBEAR": {
+    "name": "VB BEAR",
+    "mmsi": "218029040",
+    "laenge": null,
+    "shipType": 52,
+    "ort": "Im Hafen.",
+    "lat": 53.5431,
+    "lng": 9.9183,
+    "sog": 0,
+    "cog": 244,
+    "uhrzeit": "02:02",
+    "ts": 1796691802181
+  },
+  "HARBURG": {
+    "name": "HARBURG",
+    "mmsi": "211472760",
+    "laenge": 30,
+    "shipType": 60,
+    "ort": "Vor Teufelsbrück / Finkenwerder",
+    "lat": 53.5351,
+    "lng": 9.8809,
+    "sog": 0,
+    "cog": 355,
+    "uhrzeit": "02:02",
+    "ts": 1796691802828
+  },
+  "VBSATURNUS": {
+    "name": "VB SATURNUS",
+    "mmsi": "211135190",
+    "laenge": null,
+    "shipType": 52,
+    "ort": "Im Hafen.",
+    "lat": 53.5452,
+    "lng": 9.9614,
+    "sog": 0,
+    "cog": 334,
+    "uhrzeit": "02:02",
+    "ts": 1796691805419
+  },
+  "JOHANNESDALMANN": {
+    "name": "JOHANNES DALMANN",
+    "mmsi": "211701890",
+    "laenge": 31,
+    "shipType": 99,
+    "ort": "Im Hafen.",
+    "lat": 53.5257,
+    "lng": 10.0033,
+    "sog": 0,
+    "cog": 360,
+    "uhrzeit": "02:02",
+    "ts": 1796691805632
+  },
+  "HEINRICH2": {
+    "name": "HEINRICH 2",
+    "mmsi": "211515230",
+    "laenge": 43,
+    "shipType": 80,
+    "ort": "Im Hafen.",
+    "lat": 53.4712,
+    "lng": 9.9882,
+    "sog": 0,
+    "cog": 88,
+    "uhrzeit": "02:02",
+    "ts": 1796691807244
+  },
+  "AMBER": {
+    "name": "AMBER",
+    "mmsi": "244780387",
+    "laenge": 86,
+    "shipType": 89,
+    "ort": "Vor Brokdorf",
+    "lat": 53.8579,
+    "lng": 9.3003,
+    "sog": 12.3,
+    "cog": 123,
+    "uhrzeit": "02:02",
+    "ts": 1796691807463
+  },
+  "TOLLERORT": {
+    "name": "TOLLERORT",
+    "mmsi": "211437340",
+    "laenge": null,
+    "shipType": 69,
+    "ort": "Vor Teufelsbrück / Finkenwerder",
+    "lat": 53.5351,
+    "lng": 9.8806,
+    "sog": 0,
+    "cog": 4,
+    "uhrzeit": "02:02",
+    "ts": 1796691807964
+  },
+  "PAULABICHT": {
+    "name": "PAUL ABICHT",
+    "mmsi": "211184630",
+    "laenge": null,
+    "shipType": null,
+    "ort": "Im Hafen.",
+    "lat": 53.5449,
+    "lng": 9.9716,
+    "sog": 0,
+    "cog": 360,
+    "uhrzeit": "02:02",
+    "ts": 1796691808201
+  },
+  "FELIX": {
+    "name": "FELIX",
+    "mmsi": "244890853",
+    "laenge": null,
+    "shipType": 39,
+    "ort": "Vor Brunsbüttel (NOK)",
+    "lat": 53.8852,
+    "lng": 9.1948,
+    "sog": 4,
+    "cog": 244,
+    "uhrzeit": "02:02",
+    "ts": 1796691808477
+  },
+  "BALTICSPLIT": {
+    "name": "BALTIC SPLIT",
+    "mmsi": "255915585",
+    "laenge": null,
+    "shipType": null,
+    "ort": "Vor Brunsbüttel (NOK)",
+    "lat": 54.0034,
+    "lng": 9.2939,
+    "sog": 6.9,
+    "cog": 12,
+    "uhrzeit": "02:02",
+    "ts": 1796691808835
+  },
+  "FEHAR": {
+    "name": "FEHAR",
+    "mmsi": "244377553",
+    "laenge": 86,
+    "shipType": 79,
+    "ort": "Vor Teufelsbrück / Finkenwerder",
+    "lat": 53.5241,
+    "lng": 9.8896,
+    "sog": 0,
+    "cog": 360,
+    "uhrzeit": "02:02",
+    "ts": 1796691810941
+  },
+  "BREMERHAVEN": {
+    "name": "BREMERHAVEN",
+    "mmsi": "211595610",
+    "laenge": 60,
+    "shipType": 60,
+    "ort": "Bei Cuxhaven",
+    "lat": 53.5364,
+    "lng": 8.5804,
+    "sog": 0,
+    "cog": 251,
+    "uhrzeit": "02:02",
+    "ts": 1796691811448
+  },
+  "UWEDEYMANN": {
+    "name": "UWE DEYMANN",
+    "mmsi": "211888150",
+    "laenge": 110,
+    "shipType": 80,
+    "ort": "Vor Teufelsbrück / Finkenwerder",
+    "lat": 53.5387,
+    "lng": 9.8804,
+    "sog": 0,
+    "cog": 360,
+    "uhrzeit": "02:02",
+    "ts": 1796691811648
+  },
+  "GROSSNORDSEE": {
+    "name": "GROSSNORDSEE",
+    "mmsi": "218008130",
+    "laenge": null,
+    "shipType": null,
+    "ort": "Vor Brunsbüttel (NOK)",
+    "lat": 53.8999,
+    "lng": 9.1593,
+    "sog": 0,
+    "cog": 193,
+    "uhrzeit": "02:02",
+    "ts": 1796691812123
+  },
+  "OPPELN": {
+    "name": "OPPELN",
+    "mmsi": "211445200",
+    "laenge": null,
+    "shipType": null,
+    "ort": "Vor Brunsbüttel (NOK)",
+    "lat": 53.9101,
+    "lng": 9.1784,
+    "sog": 0,
+    "cog": 360,
+    "uhrzeit": "02:02",
+    "ts": 1796691813110
+  },
+  "MAX": {
+    "name": "MAX",
+    "mmsi": "246910000",
+    "laenge": null,
+    "shipType": null,
+    "ort": "Vor Brunsbüttel (NOK)",
+    "lat": 53.8881,
+    "lng": 9.191,
+    "sog": 0,
+    "cog": 218,
+    "uhrzeit": "02:02",
+    "ts": 1796691813643
+  },
+  "KEHRWIEDER": {
+    "name": "KEHRWIEDER",
+    "mmsi": "211261270",
+    "laenge": 30,
+    "shipType": 60,
+    "ort": "Im Hafen.",
+    "lat": 53.5451,
+    "lng": 9.957,
+    "sog": 0,
+    "cog": 337,
+    "uhrzeit": "02:02",
+    "ts": 1796691816790
+  },
+  "KONSUL": {
+    "name": "KONSUL",
+    "mmsi": "211807290",
+    "laenge": null,
+    "shipType": 69,
+    "ort": "Im Hafen.",
+    "lat": 53.5445,
+    "lng": 9.9857,
+    "sog": 0,
+    "cog": 360,
+    "uhrzeit": "02:02",
+    "ts": 1796691817006
+  },
+  "JOHANNES": {
+    "name": "JOHANNES",
+    "mmsi": "211795180",
+    "laenge": null,
+    "shipType": 99,
+    "ort": "Im Hafen.",
+    "lat": 53.5268,
+    "lng": 9.9705,
+    "sog": 0,
+    "cog": 360,
+    "uhrzeit": "02:02",
+    "ts": 1796691817483
+  },
+  "OEVELGOENNE": {
+    "name": "OEVELGOENNE",
+    "mmsi": "211151080",
+    "laenge": null,
+    "shipType": 60,
+    "ort": "Im Hafen.",
+    "lat": 53.5449,
+    "lng": 9.9577,
+    "sog": 0,
+    "cog": 334,
+    "uhrzeit": "02:02",
+    "ts": 1796691817979
+  },
+  "VLISTBORG": {
+    "name": "VLISTBORG",
+    "mmsi": "244850612",
+    "laenge": null,
+    "shipType": null,
+    "ort": "Bei Cuxhaven",
+    "lat": 53.8509,
+    "lng": 8.7637,
+    "sog": 9.7,
+    "cog": 310,
+    "uhrzeit": "02:02",
+    "ts": 1796691818095
+  },
+  "FAIRPLAY67": {
+    "name": "FAIRPLAY-67",
+    "mmsi": "255955000",
+    "laenge": 31,
+    "shipType": 52,
+    "ort": "Vor Brunsbüttel (NOK)",
+    "lat": 53.8871,
+    "lng": 9.1772,
+    "sog": 0.2,
+    "cog": 253,
+    "uhrzeit": "02:02",
+    "ts": 1796691843847
+  },
+  "MPOSS": {
+    "name": "MPOSS",
+    "mmsi": "211290760",
+    "laenge": 34,
+    "shipType": 99,
+    "ort": "Im Hafen.",
+    "lat": 53.5319,
+    "lng": 9.9843,
+    "sog": 0,
+    "cog": 328,
+    "uhrzeit": "02:02",
+    "ts": 1796691822179
+  },
+  "CONCORDIA": {
+    "name": "CONCORDIA",
+    "mmsi": "211436640",
+    "laenge": 32,
+    "shipType": 69,
+    "ort": "Im Hafen.",
+    "lat": 53.5433,
+    "lng": 9.9755,
+    "sog": 0,
+    "cog": 360,
+    "uhrzeit": "02:02",
+    "ts": 1796691829102
+  },
+  "OTTOABICHT": {
+    "name": "OTTO ABICHT",
+    "mmsi": "211512290",
+    "laenge": null,
+    "shipType": 60,
+    "ort": "Vor Teufelsbrück / Finkenwerder",
+    "lat": 53.5366,
+    "lng": 9.8705,
+    "sog": 0,
+    "cog": 360,
+    "uhrzeit": "02:02",
+    "ts": 1796691825055
+  },
+  "ALSTERSCHWAN": {
+    "name": "ALSTERSCHWAN",
+    "mmsi": "211155250",
+    "laenge": null,
+    "shipType": null,
+    "ort": "Im Hafen.",
+    "lat": 53.5531,
+    "lng": 9.9944,
+    "sog": 0,
+    "cog": 360,
+    "uhrzeit": "02:02",
+    "ts": 1796691825828
+  },
+  "SCHWARTENBEK": {
+    "name": "SCHWARTENBEK",
+    "mmsi": "246832000",
+    "laenge": null,
+    "shipType": 52,
+    "ort": "Bei Cuxhaven",
+    "lat": 53.5373,
+    "lng": 8.574,
+    "sog": 0,
+    "cog": 320,
+    "uhrzeit": "02:02",
+    "ts": 1796691826673
+  },
+  "VISURGIS": {
+    "name": "VISURGIS",
+    "mmsi": "211537690",
+    "laenge": null,
+    "shipType": 50,
+    "ort": "Auf See / Nordsee",
+    "lat": 53.5678,
+    "lng": 8.5487,
+    "sog": 0,
+    "cog": 236,
+    "uhrzeit": "02:02",
+    "ts": 1796691828853
+  },
+  "IJSSELDELTA": {
+    "name": "IJSSELDELTA",
+    "mmsi": "245709000",
+    "laenge": 99,
+    "shipType": 33,
+    "ort": "Im Hafen.",
+    "lat": 53.5386,
+    "lng": 10.0017,
+    "sog": 1.2,
+    "cog": 242,
+    "uhrzeit": "02:02",
+    "ts": 1796691829002
+  },
+  "STNIKOLAUS": {
+    "name": "ST NIKOLAUS",
+    "mmsi": "211706910",
+    "laenge": null,
+    "shipType": 60,
+    "ort": "Im Hafen.",
+    "lat": 53.5449,
+    "lng": 9.9566,
+    "sog": 0,
+    "cog": 167,
+    "uhrzeit": "02:02",
+    "ts": 1796691829343
+  },
+  "ZENIT": {
+    "name": "ZENIT",
+    "mmsi": "211411980",
+    "laenge": 30,
+    "shipType": 90,
+    "ort": "Bei Cuxhaven",
+    "lat": 53.5379,
+    "lng": 8.5823,
+    "sog": 0.1,
+    "cog": 162,
+    "uhrzeit": "02:02",
+    "ts": 1796691829544
+  },
+  "REINHARDWOLTMAN": {
+    "name": "REINHARD WOLTMAN",
+    "mmsi": "211693600",
+    "laenge": null,
+    "shipType": 99,
+    "ort": "Im Hafen.",
+    "lat": 53.5257,
+    "lng": 10.0029,
+    "sog": 0,
+    "cog": 360,
+    "uhrzeit": "02:02",
+    "ts": 1796691830168
+  },
+  "GSLSUSAN": {
+    "name": "GSL SUSAN",
+    "mmsi": "636019366",
+    "laenge": null,
+    "shipType": null,
+    "ort": "Vor Blankenese",
+    "lat": 53.5479,
+    "lng": 9.8382,
+    "sog": 6.1,
+    "cog": 107,
+    "uhrzeit": "02:02",
+    "ts": 1796691830565
+  },
+  "SVITZERROTA": {
+    "name": "SVITZER ROTA",
+    "mmsi": "219285000",
+    "laenge": null,
+    "shipType": 52,
+    "ort": "Bei Cuxhaven",
+    "lat": 53.5474,
+    "lng": 8.566,
+    "sog": 0,
+    "cog": 155,
+    "uhrzeit": "02:02",
+    "ts": 1796691831010
+  },
+  "CELLUS": {
+    "name": "CELLUS",
+    "mmsi": "211284350",
+    "laenge": null,
+    "shipType": null,
+    "ort": "Vor Brunsbüttel (NOK)",
+    "lat": 53.8667,
+    "lng": 9.042,
+    "sog": 13.5,
+    "cog": 40,
+    "uhrzeit": "02:02",
+    "ts": 1796691832756
+  },
+  "ERNSTSTURM": {
+    "name": "ERNST STURM",
+    "mmsi": "211474990",
+    "laenge": 58,
+    "shipType": 69,
+    "ort": "Vor Glückstadt",
+    "lat": 53.7869,
+    "lng": 9.3432,
+    "sog": 0,
+    "cog": 267,
+    "uhrzeit": "02:02",
+    "ts": 1796691833606
+  },
+  "HH204": {
+    "name": "HH 204",
+    "mmsi": "211247340",
+    "laenge": 59,
+    "shipType": 99,
+    "ort": "Im Hafen.",
+    "lat": 53.4702,
+    "lng": 9.988,
+    "sog": 0,
+    "cog": 260,
+    "uhrzeit": "02:02",
+    "ts": 1796691834418
+  },
+  "WALTER": {
+    "name": "WALTER",
+    "mmsi": "211498060",
+    "laenge": null,
+    "shipType": 52,
+    "ort": "Im Hafen.",
+    "lat": 53.5335,
+    "lng": 9.9754,
+    "sog": 0,
+    "cog": 360,
+    "uhrzeit": "02:02",
+    "ts": 1796691835998
+  },
+  "HERTHAABICHT": {
+    "name": "HERTHA  ABICHT",
+    "mmsi": "211338280",
+    "laenge": null,
+    "shipType": 69,
+    "ort": "Im Hafen.",
+    "lat": 53.5451,
+    "lng": 9.9713,
+    "sog": 0,
+    "cog": 360,
+    "uhrzeit": "02:02",
+    "ts": 1796691836803
+  },
+  "BRUECKENKIEKER": {
+    "name": "BRUECKENKIEKER",
+    "mmsi": "211307810",
+    "laenge": null,
+    "shipType": 99,
+    "ort": "Im Hafen.",
+    "lat": 53.5254,
+    "lng": 10.0022,
+    "sog": 0,
+    "cog": 4,
+    "uhrzeit": "02:02",
+    "ts": 1796691838358
+  },
+  "VBRECHTENFLETH": {
+    "name": "VB RECHTENFLETH",
+    "mmsi": "211283410",
+    "laenge": null,
+    "shipType": 52,
+    "ort": "Bei Cuxhaven",
+    "lat": 53.4994,
+    "lng": 8.5868,
+    "sog": 0,
+    "cog": 172,
+    "uhrzeit": "02:02",
+    "ts": 1796691841537
+  },
+  "LOTHLORIEN": {
+    "name": "LOTH LORIEN",
+    "mmsi": "245994000",
+    "laenge": 47,
+    "shipType": 60,
+    "ort": "Im Hafen.",
+    "lat": 53.4677,
+    "lng": 9.9894,
+    "sog": 0,
+    "cog": 0,
+    "uhrzeit": "02:02",
+    "ts": 1796691843633
+  },
+  "HANSENSIEN": {
+    "name": "HANSEN SIEN",
+    "mmsi": "211537680",
+    "laenge": null,
+    "shipType": null,
+    "ort": "Im Hafen.",
+    "lat": 53.5337,
+    "lng": 9.974,
+    "sog": 0,
+    "cog": 24,
+    "uhrzeit": "02:02",
+    "ts": 1796691844045
+  },
+  "IBIS4": {
+    "name": "IBIS 4",
+    "mmsi": "244710062",
+    "laenge": 50,
+    "shipType": 33,
+    "ort": "Im Hafen.",
+    "lat": 53.5241,
+    "lng": 9.9663,
+    "sog": 0,
+    "cog": 251,
+    "uhrzeit": "02:02",
+    "ts": 1796691848018
+  },
+  "RODIE2": {
+    "name": "RODIE 2",
+    "mmsi": "244770477",
+    "laenge": null,
+    "shipType": 99,
+    "ort": "Im Hafen.",
+    "lat": 53.517,
+    "lng": 9.9746,
+    "sog": 0,
+    "cog": 360,
+    "uhrzeit": "02:02",
+    "ts": 1796691848506
+  },
+  "FAIRPLAY57": {
+    "name": "FAIRPLAY-57",
+    "mmsi": "211247120",
+    "laenge": null,
+    "shipType": 52,
+    "ort": "Vor Brunsbüttel (NOK)",
+    "lat": 53.8958,
+    "lng": 9.1544,
+    "sog": 0.1,
+    "cog": 193,
+    "uhrzeit": "02:02",
+    "ts": 1796691848896
+  },
+  "HAMBURGENSIE": {
+    "name": "HAMBURGENSIE",
+    "mmsi": "211611680",
+    "laenge": null,
+    "shipType": 69,
+    "ort": "Im Hafen.",
+    "lat": 53.5447,
+    "lng": 9.9553,
+    "sog": 0,
+    "cog": 124,
+    "uhrzeit": "02:02",
+    "ts": 1796691852281
+  },
+  "FAIRPLAY85": {
+    "name": "FAIRPLAY 85",
+    "mmsi": "255917312",
+    "laenge": null,
+    "shipType": 52,
+    "ort": "Im Hafen.",
+    "lat": 53.5433,
+    "lng": 9.9226,
+    "sog": 0,
+    "cog": 222,
+    "uhrzeit": "02:02",
+    "ts": 1796691852832
+  },
+  "QUINTUS": {
+    "name": "QUINTUS",
+    "mmsi": "211378690",
+    "laenge": null,
+    "shipType": null,
+    "ort": "Im Hafen.",
+    "lat": 53.5324,
+    "lng": 9.9684,
+    "sog": 0,
+    "cog": 48,
+    "uhrzeit": "02:02",
+    "ts": 1796691856177
+  },
+  "MIRAMAR": {
+    "name": "MIRAMAR",
+    "mmsi": "211287810",
+    "laenge": null,
+    "shipType": null,
+    "ort": "Im Hafen.",
+    "lat": 53.4927,
+    "lng": 10.0867,
+    "sog": 0,
+    "cog": 258,
+    "uhrzeit": "02:02",
+    "ts": 1796691856704
+  },
+  "TAUCHER10": {
+    "name": "TAUCHER 10",
+    "mmsi": "211630850",
+    "laenge": null,
+    "shipType": null,
+    "ort": "Vor Otterndorf",
+    "lat": 53.819,
+    "lng": 9.0399,
+    "sog": 0,
+    "cog": 360,
+    "uhrzeit": "02:02",
+    "ts": 1796691857131
+  },
+  "TOMEA": {
+    "name": "TOMEA",
+    "mmsi": "211258420",
+    "laenge": null,
+    "shipType": null,
+    "ort": "Vor Teufelsbrück / Finkenwerder",
+    "lat": 53.5397,
+    "lng": 9.8563,
+    "sog": 0,
+    "cog": 360,
+    "uhrzeit": "02:02",
+    "ts": 1796691858261
   },
   "_mmsiCache": {
     "205231000": "ATLANTIS",
@@ -2048,6 +2841,7 @@
     "211521060": "SCHLEPPKO 7",
     "211523490": "BHV ATHLET",
     "211523910": "EBBA2",
+    "211526910": "SOPHIE",
     "211527960": "MOORING TUG 2",
     "211531070": "RHEIN",
     "211532590": "BALLINSTADT",
@@ -2413,6 +3207,7 @@
     "244790607": "EEMSLIFT NELLI",
     "244820165": "ARKLOW BEACH",
     "244850116": "LADY AMI",
+    "244850612": "VLISTBORG",
     "244854000": "SOLENTBANK",
     "244860325": "MERWEBORG",
     "244860529": "HENDRIK S",
@@ -2511,6 +3306,7 @@
     "255806226": "KATELINA",
     "255806303": "ANNETTE ESSBERGER",
     "255806352": "FINE SCHEPERS",
+    "255806363": "PERSEUS",
     "255806365": "ANTARES",
     "255806390": "VINDOE",
     "255806436": "ANNE D",
@@ -2518,6 +3314,7 @@
     "255848000": "ALS",
     "255871000": "EMS POWER",
     "255915000": "WILSON FLEX I",
+    "255915585": "BALTIC SPLIT",
     "255915649": "SONGA ORION",
     "255915667": "ELBINSEL",
     "255915696": "FAIRPLAY-68",
@@ -2729,6 +3526,7 @@
     "636016361": "CHEM NEW YORK",
     "636017870": "DONINGTON",
     "636018322": "MSC ASLI II",
+    "636019366": "GSL SUSAN",
     "636020874": "FARMER",
     "636020917": "PACIFIC CITRINE",
     "636020945": "MY MIRA",
@@ -2751,6 +3549,7 @@
     "636025338": "PAFSANIAS",
     "636025450": "MSC IERANTO",
     "636025672": "NETA A.",
+    "636027248": "MONJASA TRIGGER",
     "636092979": "REGINA OLDENDORFF",
     "636093154": "NINGBO EXPRESS",
     "636093164": "AL RIFFA",
@@ -2868,7 +3667,7 @@
     "211468560": 135,
     "211468870": 80,
     "211470690": 85,
-    "211471070": 84,
+    "211471070": 127,
     "211471880": 100,
     "211472760": 30,
     "211473470": 49,
@@ -3099,6 +3898,7 @@
     "255805899": 149,
     "255805906": 139,
     "255806352": 141,
+    "255806363": 140,
     "255915649": 140,
     "255915667": 170,
     "255915696": 31,
@@ -3238,6 +4038,7 @@
     "636025338": 229,
     "636025450": 368,
     "636025672": 158,
+    "636027248": 145,
     "636092979": 260,
     "636093154": 320,
     "636093164": 366,
@@ -3294,6 +4095,7 @@
     "211182030": 99,
     "211183070": 69,
     "211184520": 79,
+    "211184630": 69,
     "211184640": 69,
     "211184660": 99,
     "211184930": 99,
@@ -3805,6 +4607,7 @@
     "255805899": 71,
     "255805906": 70,
     "255806352": 71,
+    "255806363": 71,
     "255871000": 32,
     "255915649": 80,
     "255915667": 70,
@@ -3940,6 +4743,7 @@
     "636025338": 70,
     "636025450": 72,
     "636025672": 79,
+    "636027248": 80,
     "636092979": 70,
     "636093154": 71,
     "636093164": 71,
