@@ -123,8 +123,8 @@
     "laenge": 167,
     "liegeplatz": "HHLA-CTT",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-07",
     "planAnkunft": "23:00",
     "planAnkunftInfo": "07.12. 23:00 Uhr",
@@ -132,8 +132,8 @@
     "abfahrtIso": "2026-12-08",
     "planAbfahrtZeit": "15:00",
     "planAbfahrtInfo": "08.12. 15:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "11:55",
+    "istAbfahrtInfo": "08.12. 11:55 Uhr (Signal)"
   },
   {
     "name": "Xin Chang Sha",
@@ -276,8 +276,8 @@
     "laenge": 364,
     "liegeplatz": "HHLA-CTB",
     "richtung": "ANKUNFT",
-    "imHafen": false,
-    "abgelegt": true,
+    "imHafen": true,
+    "abgelegt": false,
     "ankunftIso": "2026-12-06",
     "planAnkunft": "17:00",
     "planAnkunftInfo": "06.12. 17:00 Uhr",
