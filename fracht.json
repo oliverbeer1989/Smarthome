@@ -1,22 +1,5 @@
 [
   {
-    "name": "GSL Susan",
-    "laenge": 260,
-    "liegeplatz": "Eurogate CTH",
-    "richtung": "ANKUNFT",
-    "imHafen": false,
-    "abgelegt": false,
-    "ankunftIso": "2026-12-08",
-    "planAnkunft": "03:00",
-    "planAnkunftInfo": "08.12. 03:00 Uhr",
-    "istAnkunft": "",
-    "abfahrtIso": "2026-12-09",
-    "planAbfahrtZeit": "03:00",
-    "planAbfahrtInfo": "09.12. 03:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
-  },
-  {
     "name": "Elbwind",
     "laenge": 151,
     "liegeplatz": "Eurogate CTH",
@@ -47,6 +30,23 @@
     "abfahrtIso": "2026-12-09",
     "planAbfahrtZeit": "07:00",
     "planAbfahrtInfo": "09.12. 07:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
+    "name": "GSL Susan",
+    "laenge": 260,
+    "liegeplatz": "Eurogate CTH",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-08",
+    "planAnkunft": "03:00",
+    "planAnkunftInfo": "08.12. 03:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-09",
+    "planAbfahrtZeit": "03:00",
+    "planAbfahrtInfo": "09.12. 03:00 Uhr (ca.)",
     "istAbfahrt": "",
     "istAbfahrtInfo": ""
   },
