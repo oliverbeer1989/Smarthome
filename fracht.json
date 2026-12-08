@@ -1,22 +1,5 @@
 [
   {
-    "name": "MSC Brittany",
-    "laenge": 299,
-    "liegeplatz": "HHLA-CTB",
-    "richtung": "ANKUNFT",
-    "imHafen": false,
-    "abgelegt": false,
-    "ankunftIso": "2026-12-08",
-    "planAnkunft": "18:00",
-    "planAnkunftInfo": "08.12. 18:00 Uhr",
-    "istAnkunft": "",
-    "abfahrtIso": "2026-12-09",
-    "planAbfahrtZeit": "18:00",
-    "planAbfahrtInfo": "09.12. 18:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
-  },
-  {
     "name": "Liverpool Express",
     "laenge": 281,
     "liegeplatz": "HHLA-CTA",
@@ -64,6 +47,23 @@
     "abfahrtIso": "2026-12-08",
     "planAbfahrtZeit": "15:00",
     "planAbfahrtInfo": "08.12. 15:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
+    "name": "MSC Brittany",
+    "laenge": 299,
+    "liegeplatz": "HHLA-CTB",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-08",
+    "planAnkunft": "18:00",
+    "planAnkunftInfo": "08.12. 18:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-09",
+    "planAbfahrtZeit": "18:00",
+    "planAbfahrtInfo": "09.12. 18:00 Uhr (ca.)",
     "istAbfahrt": "",
     "istAbfahrtInfo": ""
   },
