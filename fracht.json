@@ -17,6 +17,23 @@
     "istAbfahrtInfo": ""
   },
   {
+    "name": "Expert",
+    "laenge": 157,
+    "liegeplatz": "HHLA-CTT",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-09",
+    "planAnkunft": "23:00",
+    "planAnkunftInfo": "09.12. 23:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-10",
+    "planAbfahrtZeit": "23:00",
+    "planAbfahrtInfo": "10.12. 23:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "ONE Truth",
     "laenge": 400,
     "liegeplatz": "HHLA-CTB",
