@@ -1,22 +1,5 @@
 [
   {
-    "name": "Elbwind",
-    "laenge": 151,
-    "liegeplatz": "HHLA-CTB",
-    "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
-    "ankunftIso": "2026-12-09",
-    "planAnkunft": "03:00",
-    "planAnkunftInfo": "09.12. 03:00 Uhr",
-    "istAnkunft": "07.12. 14:53 Uhr (Signal)",
-    "abfahrtIso": "2026-12-08",
-    "planAbfahrtZeit": "15:00",
-    "planAbfahrtInfo": "08.12. 15:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
-  },
-  {
     "name": "Nord Ace",
     "laenge": 228,
     "liegeplatz": "Hansaport",
@@ -47,6 +30,23 @@
     "abfahrtIso": "2026-12-10",
     "planAbfahrtZeit": "05:30",
     "planAbfahrtInfo": "10.12. 05:30 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
+    "name": "Elbwind",
+    "laenge": 151,
+    "liegeplatz": "HHLA-CTB",
+    "richtung": "ANKUNFT",
+    "imHafen": true,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-09",
+    "planAnkunft": "03:00",
+    "planAnkunftInfo": "09.12. 03:00 Uhr",
+    "istAnkunft": "07.12. 14:53 Uhr (Signal)",
+    "abfahrtIso": "2026-12-08",
+    "planAbfahrtZeit": "15:00",
+    "planAbfahrtInfo": "08.12. 15:00 Uhr (ca.)",
     "istAbfahrt": "",
     "istAbfahrtInfo": ""
   },
@@ -191,8 +191,8 @@
     "laenge": 260,
     "liegeplatz": "Eurogate CTH",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-08",
     "planAnkunft": "03:00",
     "planAnkunftInfo": "08.12. 03:00 Uhr",
@@ -200,8 +200,8 @@
     "abfahrtIso": "2026-12-09",
     "planAbfahrtZeit": "03:00",
     "planAbfahrtInfo": "09.12. 03:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "04:02",
+    "istAbfahrtInfo": "09.12. 04:02 Uhr (Signal)"
   },
   {
     "name": "Rhodes Star",
