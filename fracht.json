@@ -1,22 +1,5 @@
 [
   {
-    "name": "ONE Truth",
-    "laenge": 400,
-    "liegeplatz": "HHLA-CTB",
-    "richtung": "ANKUNFT",
-    "imHafen": false,
-    "abgelegt": false,
-    "ankunftIso": "2026-12-09",
-    "planAnkunft": "17:00",
-    "planAnkunftInfo": "09.12. 17:00 Uhr",
-    "istAnkunft": "",
-    "abfahrtIso": "2026-12-10",
-    "planAbfahrtZeit": "17:00",
-    "planAbfahrtInfo": "10.12. 17:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
-  },
-  {
     "name": "Ava D",
     "laenge": 167,
     "liegeplatz": "HHLA-CTT",
@@ -30,6 +13,23 @@
     "abfahrtIso": "2026-12-08",
     "planAbfahrtZeit": "15:00",
     "planAbfahrtInfo": "08.12. 15:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
+    "name": "ONE Truth",
+    "laenge": 400,
+    "liegeplatz": "HHLA-CTB",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-09",
+    "planAnkunft": "17:00",
+    "planAnkunftInfo": "09.12. 17:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-10",
+    "planAbfahrtZeit": "17:00",
+    "planAbfahrtInfo": "10.12. 17:00 Uhr (ca.)",
     "istAbfahrt": "",
     "istAbfahrtInfo": ""
   },
@@ -140,8 +140,8 @@
     "laenge": 158,
     "liegeplatz": "HHLA-CTB",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-08",
     "planAnkunft": "16:00",
     "planAnkunftInfo": "08.12. 16:00 Uhr",
@@ -149,8 +149,8 @@
     "abfahrtIso": "2026-12-09",
     "planAbfahrtZeit": "01:00",
     "planAbfahrtInfo": "09.12. 01:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "17:09",
+    "istAbfahrtInfo": "09.12. 17:09 Uhr (Signal)"
   },
   {
     "name": "CMA CGM Aquila",
@@ -174,8 +174,8 @@
     "laenge": 170,
     "liegeplatz": "Eurogate CTH",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-08",
     "planAnkunft": "15:00",
     "planAnkunftInfo": "08.12. 15:00 Uhr",
@@ -183,8 +183,8 @@
     "abfahrtIso": "2026-12-08",
     "planAbfahrtZeit": "23:00",
     "planAbfahrtInfo": "08.12. 23:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "17:09",
+    "istAbfahrtInfo": "09.12. 17:09 Uhr (Signal)"
   },
   {
     "name": "Guayaquil Express",
