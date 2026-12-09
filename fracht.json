@@ -208,8 +208,8 @@
     "laenge": 400,
     "liegeplatz": "Hafen Hamburg",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-08",
     "planAnkunft": "07:00",
     "planAnkunftInfo": "08.12. 07:00 Uhr",
@@ -217,8 +217,8 @@
     "abfahrtIso": "2026-12-09",
     "planAbfahrtZeit": "07:00",
     "planAbfahrtInfo": "09.12. 07:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "09:49",
+    "istAbfahrtInfo": "09.12. 09:49 Uhr (Signal)"
   },
   {
     "name": "GSL Susan",
