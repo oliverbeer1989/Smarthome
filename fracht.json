@@ -34,6 +34,23 @@
     "istAbfahrtInfo": ""
   },
   {
+    "name": "EVER Aeon",
+    "laenge": 400,
+    "liegeplatz": "HHLA-CTB",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-10",
+    "planAnkunft": "06:00",
+    "planAnkunftInfo": "10.12. 06:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-11",
+    "planAbfahrtZeit": "06:00",
+    "planAbfahrtInfo": "11.12. 06:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "Containership Aurora",
     "laenge": 170,
     "liegeplatz": "HHLA-CTA",
