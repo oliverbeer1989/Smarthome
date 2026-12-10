@@ -1,22 +1,5 @@
 [
   {
-    "name": "Oakland Express",
-    "laenge": 368,
-    "liegeplatz": "Eurogate CTH",
-    "richtung": "ANKUNFT",
-    "imHafen": false,
-    "abgelegt": false,
-    "ankunftIso": "2026-12-10",
-    "planAnkunft": "05:30",
-    "planAnkunftInfo": "10.12. 05:30 Uhr",
-    "istAnkunft": "",
-    "abfahrtIso": "2026-12-11",
-    "planAbfahrtZeit": "05:30",
-    "planAbfahrtInfo": "11.12. 05:30 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
-  },
-  {
     "name": "EVER Aeon",
     "laenge": 400,
     "liegeplatz": "HHLA-CTB",
@@ -30,6 +13,23 @@
     "abfahrtIso": "2026-12-11",
     "planAbfahrtZeit": "06:00",
     "planAbfahrtInfo": "11.12. 06:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
+    "name": "Oakland Express",
+    "laenge": 368,
+    "liegeplatz": "Eurogate CTH",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-10",
+    "planAnkunft": "05:30",
+    "planAnkunftInfo": "10.12. 05:30 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-11",
+    "planAbfahrtZeit": "05:30",
+    "planAbfahrtInfo": "11.12. 05:30 Uhr (ca.)",
     "istAbfahrt": "",
     "istAbfahrtInfo": ""
   },
@@ -157,8 +157,8 @@
     "laenge": 228,
     "liegeplatz": "Hansaport",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-09",
     "planAnkunft": "04:21",
     "planAnkunftInfo": "09.12. 04:21 Uhr",
@@ -166,8 +166,8 @@
     "abfahrtIso": "2026-12-10",
     "planAbfahrtZeit": "04:21",
     "planAbfahrtInfo": "10.12. 04:21 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "05:42",
+    "istAbfahrtInfo": "10.12. 05:42 Uhr (Signal)"
   },
   {
     "name": "Mein Schiff Flow",
@@ -191,8 +191,8 @@
     "laenge": 151,
     "liegeplatz": "HHLA-CTB",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-09",
     "planAnkunft": "03:00",
     "planAnkunftInfo": "09.12. 03:00 Uhr",
@@ -200,8 +200,8 @@
     "abfahrtIso": "2026-12-08",
     "planAbfahrtZeit": "15:00",
     "planAbfahrtInfo": "08.12. 15:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "05:42",
+    "istAbfahrtInfo": "10.12. 05:42 Uhr (Signal)"
   },
   {
     "name": "Liverpool Express",
