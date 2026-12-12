@@ -1,5 +1,22 @@
 [
   {
+    "name": "Marburg",
+    "laenge": 158,
+    "liegeplatz": "HHLA-CTB",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-13",
+    "planAnkunft": "03:00",
+    "planAnkunftInfo": "13.12. 03:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-13",
+    "planAbfahrtZeit": "19:00",
+    "planAbfahrtInfo": "13.12. 19:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "DP World Limassol",
     "laenge": 168,
     "liegeplatz": "Eurogate CTH",
@@ -17,28 +34,11 @@
     "istAbfahrtInfo": ""
   },
   {
-    "name": "Marburg",
-    "laenge": 158,
-    "liegeplatz": "HHLA-CTB",
-    "richtung": "ANKUNFT",
-    "imHafen": false,
-    "abgelegt": false,
-    "ankunftIso": "2026-12-12",
-    "planAnkunft": "19:00",
-    "planAnkunftInfo": "12.12. 19:00 Uhr",
-    "istAnkunft": "",
-    "abfahrtIso": "2026-12-13",
-    "planAbfahrtZeit": "19:00",
-    "planAbfahrtInfo": "13.12. 19:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
-  },
-  {
     "name": "x Press Godavari",
     "laenge": 154,
     "liegeplatz": "HHLA-CTA",
     "richtung": "ANKUNFT",
-    "imHafen": false,
+    "imHafen": true,
     "abgelegt": false,
     "ankunftIso": "2026-12-12",
     "planAnkunft": "19:00",
