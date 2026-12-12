@@ -1,22 +1,5 @@
 [
   {
-    "name": "SFL Maui",
-    "laenge": 270,
-    "liegeplatz": "HHLA-CTA",
-    "richtung": "ANKUNFT",
-    "imHafen": false,
-    "abgelegt": false,
-    "ankunftIso": "2026-12-12",
-    "planAnkunft": "01:00",
-    "planAnkunftInfo": "12.12. 01:00 Uhr",
-    "istAnkunft": "",
-    "abfahrtIso": "2026-12-13",
-    "planAbfahrtZeit": "03:00",
-    "planAbfahrtInfo": "13.12. 03:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
-  },
-  {
     "name": "Bangkok Express",
     "laenge": 400,
     "liegeplatz": "Eurogate CTH",
@@ -47,6 +30,23 @@
     "abfahrtIso": "2026-12-13",
     "planAbfahrtZeit": "07:00",
     "planAbfahrtInfo": "13.12. 07:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
+    "name": "SFL Maui",
+    "laenge": 270,
+    "liegeplatz": "HHLA-CTA",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-12",
+    "planAnkunft": "01:00",
+    "planAnkunftInfo": "12.12. 01:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-13",
+    "planAbfahrtZeit": "03:00",
+    "planAbfahrtInfo": "13.12. 03:00 Uhr (ca.)",
     "istAbfahrt": "",
     "istAbfahrtInfo": ""
   },
