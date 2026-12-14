@@ -72,8 +72,8 @@
     "laenge": 269,
     "liegeplatz": "HHLA-CTA",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-14",
     "planAnkunft": "14:00",
     "planAnkunftInfo": "14.12. 14:00 Uhr",
@@ -81,8 +81,8 @@
     "abfahrtIso": "2026-12-15",
     "planAbfahrtZeit": "14:00",
     "planAbfahrtInfo": "15.12. 14:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "12:52",
+    "istAbfahrtInfo": "14.12. 12:52 Uhr (Signal)"
   },
   {
     "name": "Neta A",
