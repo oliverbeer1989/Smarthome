@@ -157,8 +157,8 @@
     "laenge": 168,
     "liegeplatz": "Eurogate CTH",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-14",
     "planAnkunft": "01:30",
     "planAnkunftInfo": "14.12. 01:30 Uhr",
@@ -166,8 +166,8 @@
     "abfahrtIso": "2026-12-14",
     "planAbfahrtZeit": "07:00",
     "planAbfahrtInfo": "14.12. 07:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "18:30",
+    "istAbfahrtInfo": "14.12. 18:30 Uhr (Signal)"
   },
   {
     "name": "HMM Rotterdam",
@@ -208,8 +208,8 @@
     "laenge": 272,
     "liegeplatz": "HHLA-CTB",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-13",
     "planAnkunft": "18:00",
     "planAnkunftInfo": "13.12. 18:00 Uhr",
@@ -217,8 +217,8 @@
     "abfahrtIso": "2026-12-14",
     "planAbfahrtZeit": "18:00",
     "planAbfahrtInfo": "14.12. 18:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "19:57",
+    "istAbfahrtInfo": "14.12. 19:57 Uhr (Signal)"
   },
   {
     "name": "Annalisa P",
