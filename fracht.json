@@ -191,8 +191,8 @@
     "laenge": 181,
     "liegeplatz": "HHLA-Frucht",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-14",
     "planAnkunft": "05:00",
     "planAnkunftInfo": "14.12. 05:00 Uhr",
@@ -200,8 +200,8 @@
     "abfahrtIso": "2026-12-15",
     "planAbfahrtZeit": "05:00",
     "planAbfahrtInfo": "15.12. 05:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "06:21",
+    "istAbfahrtInfo": "15.12. 06:21 Uhr (Signal)"
   },
   {
     "name": "Elbspring",
