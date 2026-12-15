@@ -17,6 +17,23 @@
     "istAbfahrtInfo": ""
   },
   {
+    "name": "Annaba",
+    "laenge": 158,
+    "liegeplatz": "HHLA-CTB",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-15",
+    "planAnkunft": "07:00",
+    "planAnkunftInfo": "15.12. 07:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-16",
+    "planAbfahrtZeit": "07:00",
+    "planAbfahrtInfo": "16.12. 07:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "Gulf Fanatir",
     "laenge": 183,
     "liegeplatz": "Hafen Hamburg",
