@@ -1,22 +1,5 @@
 [
   {
-    "name": "Cosco France",
-    "laenge": 366,
-    "liegeplatz": "HHLA-CTT",
-    "richtung": "ANKUNFT",
-    "imHafen": false,
-    "abgelegt": false,
-    "ankunftIso": "2026-12-16",
-    "planAnkunft": "20:00",
-    "planAnkunftInfo": "16.12. 20:00 Uhr",
-    "istAnkunft": "",
-    "abfahrtIso": "2026-12-17",
-    "planAbfahrtZeit": "20:00",
-    "planAbfahrtInfo": "17.12. 20:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
-  },
-  {
     "name": "Irenes Remedy",
     "laenge": 222,
     "liegeplatz": "HHLA-CTA",
@@ -30,6 +13,23 @@
     "abfahrtIso": "2026-12-17",
     "planAbfahrtZeit": "23:00",
     "planAbfahrtInfo": "17.12. 23:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
+    "name": "Cosco France",
+    "laenge": 366,
+    "liegeplatz": "HHLA-CTT",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-16",
+    "planAnkunft": "20:00",
+    "planAnkunftInfo": "16.12. 20:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-17",
+    "planAbfahrtZeit": "20:00",
+    "planAbfahrtInfo": "17.12. 20:00 Uhr (ca.)",
     "istAbfahrt": "",
     "istAbfahrtInfo": ""
   },
