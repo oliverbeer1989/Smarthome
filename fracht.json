@@ -1,5 +1,22 @@
 [
   {
+    "name": "One Harbour",
+    "laenge": 336,
+    "liegeplatz": "HHLA-CTA",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-16",
+    "planAnkunft": "18:30",
+    "planAnkunftInfo": "16.12. 18:30 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-17",
+    "planAbfahrtZeit": "18:30",
+    "planAbfahrtInfo": "17.12. 18:30 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "Annaba",
     "laenge": 158,
     "liegeplatz": "HHLA-CTB",
