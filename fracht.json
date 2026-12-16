@@ -17,6 +17,40 @@
     "istAbfahrtInfo": ""
   },
   {
+    "name": "Cosco France",
+    "laenge": 366,
+    "liegeplatz": "HHLA-CTT",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-16",
+    "planAnkunft": "20:00",
+    "planAnkunftInfo": "16.12. 20:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-17",
+    "planAbfahrtZeit": "20:00",
+    "planAbfahrtInfo": "17.12. 20:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
+    "name": "Irenes Remedy",
+    "laenge": 222,
+    "liegeplatz": "HHLA-CTA",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-16",
+    "planAnkunft": "23:00",
+    "planAnkunftInfo": "16.12. 23:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-17",
+    "planAbfahrtZeit": "23:00",
+    "planAbfahrtInfo": "17.12. 23:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "Annaba",
     "laenge": 158,
     "liegeplatz": "HHLA-CTB",
@@ -208,8 +242,8 @@
     "laenge": 300,
     "liegeplatz": "HHLA-CTA",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-15",
     "planAnkunft": "15:00",
     "planAnkunftInfo": "15.12. 15:00 Uhr",
@@ -217,16 +251,16 @@
     "abfahrtIso": "2026-12-16",
     "planAbfahrtZeit": "15:00",
     "planAbfahrtInfo": "16.12. 15:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "16:15",
+    "istAbfahrtInfo": "16.12. 16:15 Uhr (Signal)"
   },
   {
     "name": "Genco Hornet",
     "laenge": 199,
     "liegeplatz": "Hafen Hamburg",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-15",
     "planAnkunft": "15:00",
     "planAnkunftInfo": "15.12. 15:00 Uhr",
@@ -234,8 +268,8 @@
     "abfahrtIso": "2026-12-16",
     "planAbfahrtZeit": "15:00",
     "planAbfahrtInfo": "16.12. 15:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "16:15",
+    "istAbfahrtInfo": "16.12. 16:15 Uhr (Signal)"
   },
   {
     "name": "Elbwave",
