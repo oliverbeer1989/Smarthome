@@ -1,5 +1,39 @@
 [
   {
+    "name": "Gulf Fanatir",
+    "laenge": 183,
+    "liegeplatz": "Hafen Hamburg",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-16",
+    "planAnkunft": "23:30",
+    "planAnkunftInfo": "16.12. 23:30 Uhr",
+    "istAnkunft": "15.12. 02:55 Uhr (Signal)",
+    "abfahrtIso": "2026-12-16",
+    "planAbfahrtZeit": "00:30",
+    "planAbfahrtInfo": "16.12. 00:30 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
+    "name": "Ginga Lion",
+    "laenge": 159,
+    "liegeplatz": "Hafen Hamburg",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-17",
+    "planAnkunft": "02:00",
+    "planAnkunftInfo": "17.12. 02:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-18",
+    "planAbfahrtZeit": "02:00",
+    "planAbfahrtInfo": "18.12. 02:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "Irenes Remedy",
     "laenge": 222,
     "liegeplatz": "HHLA-CTA",
@@ -304,23 +338,6 @@
     "planAbfahrtInfo": "16.12. 09:30 Uhr (ca.)",
     "istAbfahrt": "10:36",
     "istAbfahrtInfo": "16.12. 10:36 Uhr (Signal)"
-  },
-  {
-    "name": "Gulf Fanatir",
-    "laenge": 183,
-    "liegeplatz": "Hafen Hamburg",
-    "richtung": "ANKUNFT",
-    "imHafen": false,
-    "abgelegt": true,
-    "ankunftIso": "2026-12-15",
-    "planAnkunft": "00:30",
-    "planAnkunftInfo": "15.12. 00:30 Uhr",
-    "istAnkunft": "15.12. 02:55 Uhr (Signal)",
-    "abfahrtIso": "2026-12-16",
-    "planAbfahrtZeit": "00:30",
-    "planAbfahrtInfo": "16.12. 00:30 Uhr (ca.)",
-    "istAbfahrt": "01:42",
-    "istAbfahrtInfo": "16.12. 01:42 Uhr (Signal)"
   },
   {
     "name": "Grande Nigeria",
