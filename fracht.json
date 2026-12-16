@@ -191,8 +191,8 @@
     "laenge": 365,
     "liegeplatz": "Hafen Hamburg",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-15",
     "planAnkunft": "21:00",
     "planAnkunftInfo": "15.12. 21:00 Uhr",
@@ -200,8 +200,8 @@
     "abfahrtIso": "2026-12-16",
     "planAbfahrtZeit": "21:00",
     "planAbfahrtInfo": "16.12. 21:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "22:10",
+    "istAbfahrtInfo": "16.12. 22:10 Uhr (Signal)"
   },
   {
     "name": "APL Barcelona",
