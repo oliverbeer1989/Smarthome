@@ -1,22 +1,5 @@
 [
   {
-    "name": "Nordic Italia",
-    "laenge": 157,
-    "liegeplatz": "Eurogate CTH",
-    "richtung": "ANKUNFT",
-    "imHafen": false,
-    "abgelegt": false,
-    "ankunftIso": "2026-12-17",
-    "planAnkunft": "06:00",
-    "planAnkunftInfo": "17.12. 06:00 Uhr",
-    "istAnkunft": "",
-    "abfahrtIso": "2026-12-18",
-    "planAbfahrtZeit": "06:00",
-    "planAbfahrtInfo": "18.12. 06:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
-  },
-  {
     "name": "Elbsummer",
     "laenge": 168,
     "liegeplatz": "HHLA-CTT",
@@ -34,11 +17,28 @@
     "istAbfahrtInfo": ""
   },
   {
+    "name": "Nordic Italia",
+    "laenge": 157,
+    "liegeplatz": "Eurogate CTH",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-17",
+    "planAnkunft": "06:00",
+    "planAnkunftInfo": "17.12. 06:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-18",
+    "planAbfahrtZeit": "06:00",
+    "planAbfahrtInfo": "18.12. 06:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "Grande Nigeria",
     "laenge": 214,
     "liegeplatz": "HHLA-Frucht",
     "richtung": "ANKUNFT",
-    "imHafen": false,
+    "imHafen": true,
     "abgelegt": false,
     "ankunftIso": "2026-12-17",
     "planAnkunft": "05:00",
@@ -208,8 +208,8 @@
     "laenge": 199,
     "liegeplatz": "Hafen Hamburg",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-16",
     "planAnkunft": "05:00",
     "planAnkunftInfo": "16.12. 05:00 Uhr",
@@ -217,8 +217,8 @@
     "abfahrtIso": "2026-12-17",
     "planAbfahrtZeit": "05:00",
     "planAbfahrtInfo": "17.12. 05:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "06:28",
+    "istAbfahrtInfo": "17.12. 06:28 Uhr (Signal)"
   },
   {
     "name": "Elbmoon",
