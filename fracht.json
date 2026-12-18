@@ -1,5 +1,22 @@
 [
   {
+    "name": "Norfolk Express",
+    "laenge": 368,
+    "liegeplatz": "Hafen Hamburg",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-18",
+    "planAnkunft": "23:00",
+    "planAnkunftInfo": "18.12. 23:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-19",
+    "planAbfahrtZeit": "23:00",
+    "planAbfahrtInfo": "19.12. 23:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "Annegret",
     "laenge": 151,
     "liegeplatz": "Hafen Hamburg",
