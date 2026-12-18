@@ -1,22 +1,5 @@
 [
   {
-    "name": "Ginga Lion",
-    "laenge": 159,
-    "liegeplatz": "Hafen Hamburg",
-    "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
-    "ankunftIso": "2026-12-18",
-    "planAnkunft": "03:00",
-    "planAnkunftInfo": "18.12. 03:00 Uhr",
-    "istAnkunft": "17.12. 03:26 Uhr (Signal)",
-    "abfahrtIso": "2026-12-18",
-    "planAbfahrtZeit": "02:00",
-    "planAbfahrtInfo": "18.12. 02:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
-  },
-  {
     "name": "Elbsummer",
     "laenge": 168,
     "liegeplatz": "HHLA-CTB",
@@ -30,6 +13,23 @@
     "abfahrtIso": "2026-12-18",
     "planAbfahrtZeit": "07:00",
     "planAbfahrtInfo": "18.12. 07:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
+    "name": "Ginga Lion",
+    "laenge": 159,
+    "liegeplatz": "Hafen Hamburg",
+    "richtung": "ANKUNFT",
+    "imHafen": true,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-18",
+    "planAnkunft": "03:00",
+    "planAnkunftInfo": "18.12. 03:00 Uhr",
+    "istAnkunft": "17.12. 03:26 Uhr (Signal)",
+    "abfahrtIso": "2026-12-18",
+    "planAbfahrtZeit": "02:00",
+    "planAbfahrtInfo": "18.12. 02:00 Uhr (ca.)",
     "istAbfahrt": "",
     "istAbfahrtInfo": ""
   },
