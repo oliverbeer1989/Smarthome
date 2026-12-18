@@ -259,8 +259,8 @@
     "laenge": 272,
     "liegeplatz": "HHLA-CTA",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-17",
     "planAnkunft": "13:00",
     "planAnkunftInfo": "17.12. 13:00 Uhr",
@@ -268,16 +268,16 @@
     "abfahrtIso": "2026-12-18",
     "planAbfahrtZeit": "13:00",
     "planAbfahrtInfo": "18.12. 13:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "14:28",
+    "istAbfahrtInfo": "18.12. 14:28 Uhr (Signal)"
   },
   {
     "name": "Maersk Laberinto",
     "laenge": 299,
     "liegeplatz": "Eurogate CTH",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-17",
     "planAnkunft": "13:00",
     "planAnkunftInfo": "17.12. 13:00 Uhr",
@@ -285,8 +285,8 @@
     "abfahrtIso": "2026-12-18",
     "planAbfahrtZeit": "13:00",
     "planAbfahrtInfo": "18.12. 13:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "14:28",
+    "istAbfahrtInfo": "18.12. 14:28 Uhr (Signal)"
   },
   {
     "name": "Nordic Italia",
