@@ -1,22 +1,5 @@
 [
   {
-    "name": "Genco Hornet",
-    "laenge": 199,
-    "liegeplatz": "Hafen Hamburg",
-    "richtung": "ANKUNFT",
-    "imHafen": false,
-    "abgelegt": false,
-    "ankunftIso": "2026-12-18",
-    "planAnkunft": "01:00",
-    "planAnkunftInfo": "18.12. 01:00 Uhr",
-    "istAnkunft": "15.12. 17:32 Uhr (Signal)",
-    "abfahrtIso": "2026-12-16",
-    "planAbfahrtZeit": "15:00",
-    "planAbfahrtInfo": "16.12. 15:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
-  },
-  {
     "name": "Ginga Lion",
     "laenge": 159,
     "liegeplatz": "Hafen Hamburg",
@@ -30,6 +13,23 @@
     "abfahrtIso": "2026-12-18",
     "planAbfahrtZeit": "02:00",
     "planAbfahrtInfo": "18.12. 02:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
+    "name": "Genco Hornet",
+    "laenge": 199,
+    "liegeplatz": "Hafen Hamburg",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-18",
+    "planAnkunft": "01:00",
+    "planAnkunftInfo": "18.12. 01:00 Uhr",
+    "istAnkunft": "15.12. 17:32 Uhr (Signal)",
+    "abfahrtIso": "2026-12-16",
+    "planAbfahrtZeit": "15:00",
+    "planAbfahrtInfo": "16.12. 15:00 Uhr (ca.)",
     "istAbfahrt": "",
     "istAbfahrtInfo": ""
   },
