@@ -2,7 +2,7 @@
   {
     "name": "Norfolk Express",
     "laenge": 368,
-    "liegeplatz": "Hafen Hamburg",
+    "liegeplatz": "Eurogate CTH",
     "richtung": "ANKUNFT",
     "imHafen": false,
     "abgelegt": false,
@@ -242,8 +242,8 @@
     "laenge": 229,
     "liegeplatz": "Hansaport",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-17",
     "planAnkunft": "21:38",
     "planAnkunftInfo": "17.12. 21:38 Uhr",
@@ -251,8 +251,8 @@
     "abfahrtIso": "2026-12-18",
     "planAbfahrtZeit": "21:38",
     "planAbfahrtInfo": "18.12. 21:38 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "22:46",
+    "istAbfahrtInfo": "18.12. 22:46 Uhr (Signal)"
   },
   {
     "name": "Suape Express",
