@@ -1,5 +1,39 @@
 [
   {
+    "name": "Annegret",
+    "laenge": 151,
+    "liegeplatz": "Hafen Hamburg",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-18",
+    "planAnkunft": "19:00",
+    "planAnkunftInfo": "18.12. 19:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-19",
+    "planAbfahrtZeit": "19:00",
+    "planAbfahrtInfo": "19.12. 19:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
+    "name": "Strategic Unity",
+    "laenge": 179,
+    "liegeplatz": "Hansaport",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-18",
+    "planAnkunft": "19:00",
+    "planAnkunftInfo": "18.12. 19:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-19",
+    "planAbfahrtZeit": "19:00",
+    "planAbfahrtInfo": "19.12. 19:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "Hercules J",
     "laenge": 151,
     "liegeplatz": "HHLA-CTB",
@@ -242,8 +276,8 @@
     "laenge": 250,
     "liegeplatz": "HHLA-Frucht",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-17",
     "planAnkunft": "14:00",
     "planAnkunftInfo": "17.12. 14:00 Uhr",
@@ -251,8 +285,8 @@
     "abfahrtIso": "2026-12-18",
     "planAbfahrtZeit": "14:00",
     "planAbfahrtInfo": "18.12. 14:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "15:21",
+    "istAbfahrtInfo": "18.12. 15:21 Uhr (Signal)"
   },
   {
     "name": "One Reinforcement",
