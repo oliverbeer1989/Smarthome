@@ -34,6 +34,23 @@
     "istAbfahrtInfo": ""
   },
   {
+    "name": "Maersk Bogor",
+    "laenge": 223,
+    "liegeplatz": "Eurogate CTH",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-19",
+    "planAnkunft": "09:00",
+    "planAnkunftInfo": "19.12. 09:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-20",
+    "planAbfahrtZeit": "09:00",
+    "planAbfahrtInfo": "20.12. 09:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "Hercules J",
     "laenge": 151,
     "liegeplatz": "Eurogate CTH",
