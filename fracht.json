@@ -51,6 +51,23 @@
     "istAbfahrtInfo": ""
   },
   {
+    "name": "DP World Limassol",
+    "laenge": 168,
+    "liegeplatz": "Eurogate CTH",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-20",
+    "planAnkunft": "01:00",
+    "planAnkunftInfo": "20.12. 01:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-21",
+    "planAbfahrtZeit": "01:00",
+    "planAbfahrtInfo": "21.12. 01:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "Xin Lian Yun Gang",
     "laenge": 279,
     "liegeplatz": "HHLA-CTT",
