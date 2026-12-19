@@ -1,22 +1,5 @@
 [
   {
-    "name": "Callao Express",
-    "laenge": 333,
-    "liegeplatz": "HHLA-CTA",
-    "richtung": "ANKUNFT",
-    "imHafen": false,
-    "abgelegt": false,
-    "ankunftIso": "2026-12-19",
-    "planAnkunft": "05:00",
-    "planAnkunftInfo": "19.12. 05:00 Uhr",
-    "istAnkunft": "",
-    "abfahrtIso": "2026-12-20",
-    "planAbfahrtZeit": "06:00",
-    "planAbfahrtInfo": "20.12. 06:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
-  },
-  {
     "name": "Hercules J",
     "laenge": 151,
     "liegeplatz": "Eurogate CTH",
@@ -30,6 +13,23 @@
     "abfahrtIso": "2026-12-18",
     "planAbfahrtZeit": "23:00",
     "planAbfahrtInfo": "18.12. 23:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
+    "name": "Callao Express",
+    "laenge": 333,
+    "liegeplatz": "HHLA-CTA",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-19",
+    "planAnkunft": "05:00",
+    "planAnkunftInfo": "19.12. 05:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-20",
+    "planAbfahrtZeit": "06:00",
+    "planAbfahrtInfo": "20.12. 06:00 Uhr (ca.)",
     "istAbfahrt": "",
     "istAbfahrtInfo": ""
   },
