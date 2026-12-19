@@ -1,5 +1,22 @@
 [
   {
+    "name": "Maersk Fredericia",
+    "laenge": 254,
+    "liegeplatz": "HHLA-CTA",
+    "richtung": "ANKUNFT",
+    "imHafen": true,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-19",
+    "planAnkunft": "23:00",
+    "planAnkunftInfo": "19.12. 23:00 Uhr",
+    "istAnkunft": "19.12. 18:30 Uhr (Signal)",
+    "abfahrtIso": "2026-12-20",
+    "planAbfahrtZeit": "23:00",
+    "planAbfahrtInfo": "20.12. 23:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "Xin Lian Yun Gang",
     "laenge": 279,
     "liegeplatz": "HHLA-CTT",
