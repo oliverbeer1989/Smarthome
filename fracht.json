@@ -36,7 +36,7 @@
   {
     "name": "DP World Limassol",
     "laenge": 168,
-    "liegeplatz": "HHLA-CTT",
+    "liegeplatz": "Eurogate CTH",
     "richtung": "ANKUNFT",
     "imHafen": false,
     "abgelegt": false,
@@ -242,8 +242,8 @@
     "laenge": 333,
     "liegeplatz": "HHLA-CTA",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-19",
     "planAnkunft": "05:00",
     "planAnkunftInfo": "19.12. 05:00 Uhr",
@@ -251,8 +251,8 @@
     "abfahrtIso": "2026-12-20",
     "planAbfahrtZeit": "06:00",
     "planAbfahrtInfo": "20.12. 06:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "06:29",
+    "istAbfahrtInfo": "20.12. 06:29 Uhr (Signal)"
   },
   {
     "name": "Ginga Lion",
