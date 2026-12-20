@@ -2,7 +2,7 @@
   {
     "name": "DP World Limassol",
     "laenge": 168,
-    "liegeplatz": "Eurogate CTH",
+    "liegeplatz": "HHLA-CTB",
     "richtung": "ANKUNFT",
     "imHafen": true,
     "abgelegt": false,
@@ -19,7 +19,7 @@
   {
     "name": "Judith",
     "laenge": 170,
-    "liegeplatz": "HHLA-CTB",
+    "liegeplatz": "Eurogate CTH",
     "richtung": "ANKUNFT",
     "imHafen": false,
     "abgelegt": false,
