@@ -1,80 +1,125 @@
 name: Schiffsanlaeufe synchronisieren
 on:
   schedule:
-    - cron: '*/30 * * * *'
+    - cron: '17 1,4,7,10,13,16,19 * * *' # 7-mal am Tag reicht, die Liste aendert sich nur alle paar Tage
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: sync-schiffe
+  cancel-in-progress: false
+
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - name: Playwright einrichten
         run: npm install --no-save playwright && npx playwright install chromium
-      - name: Tabelle im Frame laden
+      - name: Tabellen laden und Schiffsliste schreiben
         run: |
-          cat << 'EOF' > fetch.js
+          cat << 'EOF' > fetch-schiffe.js
           const { chromium } = require('playwright');
+          const fs = require('fs');
+          const BASIS = process.env.BASIS || 'https://www.schiffe-in-hamburg.de/de/';
+          const warte = (ms) => new Promise((r) => setTimeout(r, ms));
+          const jahrVon = (html) => Number((html.match(/<title>[^<]*?\b(20\d\d)\b/i) || [])[1] || 0);
+
+          // Tabelle lesen. Das Jahr steht im Titel der Seite. Zeile: [Ankunft, Uhrzeit, Abfahrt, Uhrzeit, Schiff, Liegeplatz, Erstanlauf, liegt fest, abgelegt]
+          function lese(html, jahr) {
+            const text = html
+              .replace(/<!--[\s\S]*?-->/g, ' ')
+              .replace(/<(s|strike|del)\b[^>]*>[\s\S]*?<\/\1>/gi, ' ')
+              .replace(/<img[^>]+title="[^"]*Erstanlauf[^"]*"[^>]*>/gi, '|ERSTANLAUF|')
+              .replace(/<img[^>]+_moored[^>]*>/gi, '|FEST|')
+              .replace(/<img[^>]+_dep[^>]*>/gi, '|ABGELEGT|');
+            const t = text.replace(/<[^>]+>/g, '|').replace(/&nbsp;/gi, ' ').replace(/&amp;/gi, '&').split('|').map((x) => x.replace(/\s+/g, ' ').trim()).filter(Boolean);
+            const tag = /^\d{2}\.\d{2}\.$/, zeit = /^\d{2}:\d{2}$/, liste = [];
+            let anfang = true;
+            for (let i = 0; i < t.length - 5; i++) {
+              if (!tag.test(t[i]) || !zeit.test(t[i + 1]) || !tag.test(t[i + 3])) continue;
+              const [anTag, anMon] = t[i].split('.'), [abTag, abMon] = t[i + 3].split('.');
+              if (anMon !== '12') anfang = false;
+              const anJahr = anMon === '12' && anfang ? jahr - 1 : jahr; // Silvesterlieger ganz oben in der Januar-Tabelle
+              const abJahr = Number(anMon) >= 11 && Number(abMon) <= 2 ? anJahr + 1 : anJahr;
+              const name = t[i + 5].replace(/^[-–>\s]*(?:M\/S|RMS)\s+/i, '').replace(/^[-–>\s]+/, '').trim();
+              const vor = t.slice(Math.max(0, i - 1), i + 7), ab = vor.includes('ABGELEGT');
+              liste.push([anJahr + '-' + anMon + '-' + anTag, t[i + 1], abJahr + '-' + abMon + '-' + abTag, zeit.test(t[i + 4]) ? t[i + 4] : '', name,
+                (t[i + 6] || '').replace(/[^HASBÜLOW]/g, '').slice(0, 1), t.slice(i, i + 9).includes('ERSTANLAUF') ? 1 : 0, ab || vor.includes('FEST') ? 1 : 0, ab ? 1 : 0]);
+              i += 5;
+            }
+            return liste;
+          }
+
           (async () => {
             const browser = await chromium.launch();
             const context = await browser.newContext({
               userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36'
             });
-            const page = await context.newPage();
-
-            await page.goto('https://schiffe-in-hamburg.de', { waitUntil: 'networkidle' });
-            await page.waitForTimeout(1000);
-
-            // Im Menü auf "Anläufe" klicken, damit das Frame mit der Jahrestabelle lädt
-            for (const frame of page.frames()) {
-              try {
-                const link = frame.locator('a[href*="calls"]').first();
-                if (await link.count() > 0) {
-                  await link.click();
-                  break;
+            // Seite direkt laden, bis zu 4 Versuche. Nur eine vollstaendige Tabelle zaehlt.
+            const hole = async (datei, sollJahr, mindestens, versuche) => {
+              for (let v = 1; v <= versuche; v++) {
+                const page = await context.newPage();
+                try {
+                  const res = await page.goto(BASIS + datei, { referer: BASIS + 'index.htm', waitUntil: 'domcontentloaded', timeout: 45000 });
+                  if (res && res.status() === 404) { console.log(datei, 'gibt es nicht'); return null; }
+                  const html = await page.content(), jahr = jahrVon(html), liste = jahr ? lese(html, jahr) : [];
+                  if (res && res.ok() && jahr && (!sollJahr || jahr === sollJahr) && liste.length >= mindestens) {
+                    console.log(datei, 'Jahr', jahr, 'Anlaeufe', liste.length, 'Bytes', html.length);
+                    return { html, jahr, liste };
+                  }
+                  console.log(datei, 'Versuch', v, 'unvollstaendig: Status', res && res.status(), 'Jahr', jahr, 'Anlaeufe', liste.length);
+                } catch (e) {
+                  console.log(datei, 'Versuch', v, e.message.split('\n')[0]);
+                } finally {
+                  await page.close();
                 }
-              } catch (e) {}
-            }
-            await page.waitForTimeout(2500);
+                if (v < versuche) await warte(v * Number(process.env.PAUSE || 15000));
+              }
+              return null;
+            };
 
-            // Den Frame mit der großen Jahrestabelle heraussuchen
-            let bestHtml = await page.content();
-            for (const frame of page.frames()) {
-              try {
-                const fHtml = await frame.content();
-                console.log('Frame:', frame.url(), 'Bytes:', fHtml.length);
-                if (fHtml.length > bestHtml.length) {
-                  bestHtml = fHtml;
-                }
-              } catch (e) {}
+            const haupt = await hole('_calls.htm', 0, 50, 4);
+            if (!haupt) {
+              console.log('Tabelle nicht erreichbar. Die bisherige Liste bleibt unveraendert.');
+              await browser.close();
+              process.exit(1);
             }
-
-            // Fallback: Falls das Frame noch nicht geladen war, direkt mit Referer öffnen
-            if (bestHtml.length < 30000) {
-              await page.goto('https://schiffe-in-hamburg.de_calls_2026.htm', {
-                referer: 'https://schiffe-in-hamburg.de',
-                waitUntil: 'networkidle'
-              });
-              bestHtml = await page.content();
-            }
-
-            require('fs').writeFileSync('calls.htm', bestHtml, 'utf8');
-            console.log('Gespeichert Bytes:', bestHtml.length);
+            let alt = [];
+            try { alt = JSON.parse(fs.readFileSync('schiffe.json', 'utf8')).schiffe || []; } catch (e) {}
+            const nachbar = async (jahr) => {
+              const s = await hole('_calls_' + jahr + '.htm', jahr, 5, 2);
+              return s ? s.liste : alt.filter((x) => x[0].startsWith(jahr + '-')); // nicht erreichbar: alter Stand
+            };
+            const vorher = await nachbar(haupt.jahr - 1), nachher = await nachbar(haupt.jahr + 1);
             await browser.close();
-          })();
+
+            // Steht ein Anlauf in zwei Listen (Silvester), gewinnt die Hauptliste
+            const schon = new Set(), schiffe = [];
+            for (const x of [...haupt.liste, ...vorher, ...nachher]) {
+              const k = x[0] + x[4].toLowerCase();
+              if (!schon.has(k)) { schon.add(k); schiffe.push(x); }
+            }
+            schiffe.sort((a, b) => (a[0] + a[1]).localeCompare(b[0] + b[1])); // gleiche Zeit: Reihenfolge der Tabelle bleibt
+            fs.writeFileSync('calls.htm', haupt.html, 'utf8');
+            fs.writeFileSync('schiffe.json', '{"jahr":' + haupt.jahr + ',"schiffe":[\n' + schiffe.map((x) => JSON.stringify(x)).join(',\n') + '\n]}\n', 'utf8');
+            console.log('Gespeichert:', schiffe.length, 'Anlaeufe');
+          })().catch((e) => { console.error(e); process.exit(1); });
           EOF
-          node fetch.js
-          rm -f fetch.js
+          node fetch-schiffe.js
+          rm -f fetch-schiffe.js
       - name: Auf GitHub speichern
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add calls.htm
-          if ! git diff --staged --quiet; then
-            git commit -m "Update Schiffsanlaeufe"
-            git pull --rebase
-            git push
-          fi
+          git add calls.htm schiffe.json
+          if git diff --staged --quiet; then echo "Keine Aenderung"; exit 0; fi
+          git commit -m "Update Schiffsanlaeufe"
+          for i in 1 2 3 4 5; do
+            git pull --rebase && git push && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
