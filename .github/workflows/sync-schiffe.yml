@@ -48,7 +48,7 @@ jobs:
               const name = t[i + 5].replace(/^[-–>\s]*(?:M\/S|RMS)\s+/i, '').replace(/^[-–>\s]+/, '').trim();
               const vor = t.slice(Math.max(0, i - 1), i + 7), ab = vor.includes('ABGELEGT');
               liste.push([anJahr + '-' + anMon + '-' + anTag, t[i + 1], abJahr + '-' + abMon + '-' + abTag, zeit.test(t[i + 4]) ? t[i + 4] : '', name,
-                (t[i + 6] || '').replace(/[^HASBÜLOW]/g, '').slice(0, 1), t.slice(i, i + 9).includes('ERSTANLAUF') ? 1 : 0, ab || vor.includes('FEST') ? 1 : 0, ab ? 1 : 0]);
+                (/^[HASBÜLOW](?![a-zäöüß])/.exec(t[i + 6] || '') || [''])[0], t.slice(i, i + 9).includes('ERSTANLAUF') ? 1 : 0, ab || vor.includes('FEST') ? 1 : 0, ab ? 1 : 0]);
               i += 5;
             }
             return liste;
