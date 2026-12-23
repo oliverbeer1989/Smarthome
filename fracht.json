@@ -24,8 +24,8 @@
     "imHafen": false,
     "abgelegt": false,
     "ankunftIso": "2026-12-23",
-    "planAnkunft": "04:00",
-    "planAnkunftInfo": "23.12. 04:00 Uhr",
+    "planAnkunft": "04:30",
+    "planAnkunftInfo": "23.12. 04:30 Uhr",
     "istAnkunft": "",
     "abfahrtIso": "2026-12-24",
     "planAbfahrtZeit": "04:00",
@@ -51,12 +51,29 @@
     "istAbfahrtInfo": ""
   },
   {
+    "name": "Elbinsel",
+    "laenge": 170,
+    "liegeplatz": "HHLA-CTA",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-23",
+    "planAnkunft": "07:00",
+    "planAnkunftInfo": "23.12. 07:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-24",
+    "planAbfahrtZeit": "07:00",
+    "planAbfahrtInfo": "24.12. 07:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "Elbspring",
     "laenge": 168,
     "liegeplatz": "HHLA-CTA",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-22",
     "planAnkunft": "23:00",
     "planAnkunftInfo": "22.12. 23:00 Uhr",
@@ -64,8 +81,8 @@
     "abfahrtIso": "2026-12-23",
     "planAbfahrtZeit": "23:00",
     "planAbfahrtInfo": "23.12. 23:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "18:30",
+    "istAbfahrtInfo": "23.12. 18:30 Uhr (Signal)"
   },
   {
     "name": "Tunadal",
