@@ -208,8 +208,8 @@
     "laenge": 300,
     "liegeplatz": "Eurogate CTH",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-22",
     "planAnkunft": "11:00",
     "planAnkunftInfo": "22.12. 11:00 Uhr",
@@ -217,8 +217,8 @@
     "abfahrtIso": "2026-12-23",
     "planAbfahrtZeit": "11:00",
     "planAbfahrtInfo": "23.12. 11:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "12:16",
+    "istAbfahrtInfo": "23.12. 12:16 Uhr (Signal)"
   },
   {
     "name": "Annalisa P",
