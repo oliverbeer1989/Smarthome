@@ -1,22 +1,5 @@
 [
   {
-    "name": "MSC Valeria",
-    "laenge": 365,
-    "liegeplatz": "HHLA-CTB",
-    "richtung": "ANKUNFT",
-    "imHafen": false,
-    "abgelegt": false,
-    "ankunftIso": "2026-12-23",
-    "planAnkunft": "04:30",
-    "planAnkunftInfo": "23.12. 04:30 Uhr",
-    "istAnkunft": "",
-    "abfahrtIso": "2026-12-24",
-    "planAbfahrtZeit": "04:00",
-    "planAbfahrtInfo": "24.12. 04:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
-  },
-  {
     "name": "Mein Schiff Flow",
     "laenge": 333,
     "liegeplatz": "Cruise Center HafenCity",
@@ -47,6 +30,23 @@
     "abfahrtIso": "2026-12-23",
     "planAbfahrtZeit": "21:00",
     "planAbfahrtInfo": "23.12. 21:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
+    "name": "MSC Valeria",
+    "laenge": 365,
+    "liegeplatz": "HHLA-CTB",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-23",
+    "planAnkunft": "04:30",
+    "planAnkunftInfo": "23.12. 04:30 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-24",
+    "planAbfahrtZeit": "04:00",
+    "planAbfahrtInfo": "24.12. 04:00 Uhr (ca.)",
     "istAbfahrt": "",
     "istAbfahrtInfo": ""
   },
