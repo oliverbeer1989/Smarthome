@@ -21,8 +21,8 @@
     "laenge": 168,
     "liegeplatz": "Eurogate CTH",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-24",
     "planAnkunft": "13:00",
     "planAnkunftInfo": "24.12. 13:00 Uhr",
@@ -30,8 +30,8 @@
     "abfahrtIso": "2026-12-23",
     "planAbfahrtZeit": "23:00",
     "planAbfahrtInfo": "23.12. 23:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "18:30",
+    "istAbfahrtInfo": "24.12. 18:30 Uhr (Signal)"
   },
   {
     "name": "APL Boston",
