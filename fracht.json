@@ -17,6 +17,23 @@
     "istAbfahrtInfo": ""
   },
   {
+    "name": "AIDAnova",
+    "laenge": 337,
+    "liegeplatz": "Cruise Center Steinwerder",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-26",
+    "planAnkunft": "08:00",
+    "planAnkunftInfo": "26.12. 08:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-27",
+    "planAbfahrtZeit": "08:00",
+    "planAbfahrtInfo": "27.12. 08:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "Elbspring",
     "laenge": 168,
     "liegeplatz": "Eurogate CTH",
