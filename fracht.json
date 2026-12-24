@@ -157,8 +157,8 @@
     "laenge": 272,
     "liegeplatz": "Eurogate CTH",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-23",
     "planAnkunft": "15:30",
     "planAnkunftInfo": "23.12. 15:30 Uhr",
@@ -166,16 +166,16 @@
     "abfahrtIso": "2026-12-24",
     "planAbfahrtZeit": "15:30",
     "planAbfahrtInfo": "24.12. 15:30 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "17:16",
+    "istAbfahrtInfo": "24.12. 17:16 Uhr (Signal)"
   },
   {
     "name": "Emma Maersk",
     "laenge": 397,
     "liegeplatz": "Eurogate CTH",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-23",
     "planAnkunft": "16:00",
     "planAnkunftInfo": "23.12. 16:00 Uhr",
@@ -183,8 +183,8 @@
     "abfahrtIso": "2026-12-24",
     "planAbfahrtZeit": "16:00",
     "planAbfahrtInfo": "24.12. 16:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "17:16",
+    "istAbfahrtInfo": "24.12. 17:16 Uhr (Signal)"
   },
   {
     "name": "AS Carelia",
