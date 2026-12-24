@@ -1,22 +1,5 @@
 [
   {
-    "name": "Atlantic Star",
-    "laenge": 296,
-    "liegeplatz": "HHLA-Frucht",
-    "richtung": "ANKUNFT",
-    "imHafen": false,
-    "abgelegt": false,
-    "ankunftIso": "2026-12-24",
-    "planAnkunft": "02:00",
-    "planAnkunftInfo": "24.12. 02:00 Uhr",
-    "istAnkunft": "",
-    "abfahrtIso": "2026-12-25",
-    "planAbfahrtZeit": "02:00",
-    "planAbfahrtInfo": "25.12. 02:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
-  },
-  {
     "name": "Grande Gabon",
     "laenge": 211,
     "liegeplatz": "HHLA-Frucht",
@@ -47,6 +30,23 @@
     "abfahrtIso": "2026-12-25",
     "planAbfahrtZeit": "03:55",
     "planAbfahrtInfo": "25.12. 03:55 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
+    "name": "Atlantic Star",
+    "laenge": 296,
+    "liegeplatz": "HHLA-Frucht",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-24",
+    "planAnkunft": "02:00",
+    "planAnkunftInfo": "24.12. 02:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-25",
+    "planAbfahrtZeit": "02:00",
+    "planAbfahrtInfo": "25.12. 02:00 Uhr (ca.)",
     "istAbfahrt": "",
     "istAbfahrtInfo": ""
   },
