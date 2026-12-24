@@ -1,5 +1,22 @@
 [
   {
+    "name": "Maersk Bali",
+    "laenge": 223,
+    "liegeplatz": "Eurogate CTH",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-25",
+    "planAnkunft": "23:00",
+    "planAnkunftInfo": "25.12. 23:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-26",
+    "planAbfahrtZeit": "23:00",
+    "planAbfahrtInfo": "26.12. 23:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "Elbspring",
     "laenge": 168,
     "liegeplatz": "Eurogate CTH",
