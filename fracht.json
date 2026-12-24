@@ -21,7 +21,7 @@
     "laenge": 168,
     "liegeplatz": "Eurogate CTH",
     "richtung": "ANKUNFT",
-    "imHafen": false,
+    "imHafen": true,
     "abgelegt": false,
     "ankunftIso": "2026-12-24",
     "planAnkunft": "13:00",
