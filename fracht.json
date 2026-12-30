@@ -1,5 +1,22 @@
 [
   {
+    "name": "Al Safat",
+    "laenge": 306,
+    "liegeplatz": "HHLA-CTA",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-30",
+    "planAnkunft": "22:30",
+    "planAnkunftInfo": "30.12. 22:30 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-31",
+    "planAbfahrtZeit": "22:30",
+    "planAbfahrtInfo": "31.12. 22:30 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "Marburg",
     "laenge": 158,
     "liegeplatz": "HHLA-CTB",
@@ -89,8 +106,8 @@
     "laenge": 299,
     "liegeplatz": "Eurogate CTH",
     "richtung": "ANKUNFT",
-    "imHafen": true,
-    "abgelegt": false,
+    "imHafen": false,
+    "abgelegt": true,
     "ankunftIso": "2026-12-29",
     "planAnkunft": "14:30",
     "planAnkunftInfo": "29.12. 14:30 Uhr",
@@ -98,8 +115,8 @@
     "abfahrtIso": "2026-12-30",
     "planAbfahrtZeit": "14:30",
     "planAbfahrtInfo": "30.12. 14:30 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
+    "istAbfahrt": "19:39",
+    "istAbfahrtInfo": "30.12. 19:39 Uhr (Signal)"
   },
   {
     "name": "Grande Europa",
