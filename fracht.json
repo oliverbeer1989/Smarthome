@@ -1,5 +1,22 @@
 [
   {
+    "name": "Hercules J",
+    "laenge": 151,
+    "liegeplatz": "Eurogate CTH",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2026-12-30",
+    "planAnkunft": "05:30",
+    "planAnkunftInfo": "30.12. 05:30 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2026-12-31",
+    "planAbfahrtZeit": "05:30",
+    "planAbfahrtInfo": "31.12. 05:30 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
     "name": "GSL Chateau Dif",
     "laenge": 294,
     "liegeplatz": "Eurogate CTH",
