@@ -1,22 +1,5 @@
 [
   {
-    "name": "Irenes Remedy",
-    "laenge": 222,
-    "liegeplatz": "HHLA-CTA",
-    "richtung": "ANKUNFT",
-    "imHafen": false,
-    "abgelegt": false,
-    "ankunftIso": "2027-01-01",
-    "planAnkunft": "23:00",
-    "planAnkunftInfo": "01.01. 23:00 Uhr",
-    "istAnkunft": "",
-    "abfahrtIso": "2027-01-02",
-    "planAbfahrtZeit": "23:00",
-    "planAbfahrtInfo": "02.01. 23:00 Uhr (ca.)",
-    "istAbfahrt": "",
-    "istAbfahrtInfo": ""
-  },
-  {
     "name": "ONE Integrity",
     "laenge": 399,
     "liegeplatz": "HHLA-CTB",
@@ -36,7 +19,7 @@
   {
     "name": "Elbinsel",
     "laenge": 170,
-    "liegeplatz": "HHLA-CTT",
+    "liegeplatz": "HHLA-CTB",
     "richtung": "ANKUNFT",
     "imHafen": false,
     "abgelegt": false,
@@ -64,6 +47,23 @@
     "abfahrtIso": "2027-01-03",
     "planAbfahrtZeit": "06:00",
     "planAbfahrtInfo": "03.01. 06:00 Uhr (ca.)",
+    "istAbfahrt": "",
+    "istAbfahrtInfo": ""
+  },
+  {
+    "name": "Irenes Remedy",
+    "laenge": 222,
+    "liegeplatz": "HHLA-CTA",
+    "richtung": "ANKUNFT",
+    "imHafen": false,
+    "abgelegt": false,
+    "ankunftIso": "2027-01-01",
+    "planAnkunft": "23:00",
+    "planAnkunftInfo": "01.01. 23:00 Uhr",
+    "istAnkunft": "",
+    "abfahrtIso": "2027-01-02",
+    "planAbfahrtZeit": "23:00",
+    "planAbfahrtInfo": "02.01. 23:00 Uhr (ca.)",
     "istAbfahrt": "",
     "istAbfahrtInfo": ""
   },
